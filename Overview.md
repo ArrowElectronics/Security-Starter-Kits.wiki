@@ -59,7 +59,7 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 These boards support Bluetooth® LE and LTE-M connectivity. Trust M S2GO, which includes the OPTIGA™ Trust M, connects to the ST STM32WB55 EVK or the Silicon Labs Giant Gecko board. Arrow provides Android & iOS based mobile applications, which function as the BLE to WiFi conversion for AWS cloud services connectivity.  
 
 #### Trust M S2GO Board  
-<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Trust%20M%20S2GO%20board_transparent.png" width="90">  
+<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Trust%20M%20S2GO%20board_transparent.png" width="100">  
 
 Shield2Go (S2GO Board) for OPTIGA™ Trust M offers a unique evaluation experience for developers building security solutions — the board has one OPTIGA™ Trust M security chip on an easy to handle PCB. It provides a root of trust in the form of a unique X.509 certificate coupled with hardware support to establish a TLS (Transport Layer Security) connection between devices and cloud, forming a robust basis for secured communication. All these features enable the rapid evaluation and development of secure IoT systems.  
 
