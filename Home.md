@@ -28,3 +28,11 @@ Two wireless end node kits with the Infineon OPTIGA™ Trust M and
 </p>  
 <p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
  
+### Further Details
+See [product brief]() for a summary of product features and benefits.
+
+## Next Steps
+Click on the link the corresponds to your product.  
+* [Gateway/Edge Compute kits]()  
+* [Wireless End Node kits]()  
+ 
