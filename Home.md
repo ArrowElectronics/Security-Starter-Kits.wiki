@@ -7,9 +7,9 @@ Arrow has worked closely with several technology suppliers to create a set of so
 
 ### Arrow Security Starter Kit Platforms Include Four Kits:  
 
-Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and  
-* Arrow 96Boards SBC with the STM32MP157 MPU  
-* Arrow 96Boards SBC with the i.MX 8X application processor  
+* Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and  
+  * Arrow 96Boards SBC with the STM32MP157 MPU  
+  * Arrow 96Boards SBC with the i.MX 8X application processor  
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1.png" width="260"> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
@@ -17,10 +17,13 @@ Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and
 </p>  
 <p align="center"><b>STM32MP157-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; i.MX_8X-SSK</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;</p>  
 
+<br>  
 
-Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
-* ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
-* Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
+
+
+* Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
+  * ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
+  * Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55.png" width="300"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
