@@ -14,3 +14,14 @@ Two wireless end node kits with the Infineon OPTIGA™ Trust M and
 
 ### Gateways/Edge Compute Solution with Infineon OPTIGA™ Trusted Platform Module (TPM) 2.0  
 These kits use OPTIGA™ TPM 2.0 with AWS services to develop a gateway or edge compute solution enabled with a hardware layer security. They include a Tresor Mezzanine board with the OPTIGA™ TPM 2.0 and the Arrow 96Boards SBCs based on ST Micro STM32MP1 or NXP i.MX 8X processors.  
+
+#### Tresor Mezzanine OPTIGA™ TPM 2.0  
+The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs. It includes the OPTIGA™ SLB9670x TPM 2.0 that supports the following features:  
+<img style="float: right;" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/tresor%20mezzanine%20optiga%20tpm.png" width="250">  
+
+* Compliant to TPM Main Specification, Family "2.0"
+* Hardware and firmware are validated according to FIPS 140-2 Level 2
+* Random Number Generator (RNG) according to NIST SP800-90A
+* Full personalization with Endorsement Key (EK) and EK certificate
+* 24 PCRs (SHA-1 or SHA-256)
+* SPI interface
