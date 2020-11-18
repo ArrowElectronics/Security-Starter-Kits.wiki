@@ -1,6 +1,8 @@
 # Introduction - Security Starter Kits
 The security of connected devices is a growing concern and is now a top priority at every stage of the product design. Security has many aspects and
 breaches can occur along any single point of weakness. A comprehensive approach to device and system security is paramount and requires a thorough understanding of the relevant IoT security standards, security features required to mitigate risks, and implementation details.  
+  
+
 Arrow has worked closely with several technology suppliers to create a set of solutions that employ ten major security features and take the guesswork out of implementation and reduce your overall time to market. Using an open-source software framework, the Arrow Security Starter Kits integrate readily available wireless evaluation kits and Arrow’s 96Boards compliant single-board computers (SBCs) with Infineon’s OPTIGA™ TPM 2.0 & OPTIGA™ Trust M security solutions and AWS cloud services. Using these kits, device makers can easily add security to their end products while adhering to the latest security standards, including ETSI TS 103 645, NISTIR 8259A, and ISO 27001.
 
 ### Arrow Security Starter Kit Platforms Include Four Kits:  
