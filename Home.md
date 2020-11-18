@@ -19,8 +19,8 @@ Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and
 
 
 Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
-* Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
 * ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
+* Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55.png" width="300"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
