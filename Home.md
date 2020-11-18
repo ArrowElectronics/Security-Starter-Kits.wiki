@@ -12,10 +12,10 @@ Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and
 * Arrow 96Boards SBC with the i.MX 8X application processor  
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1.png" width="250"> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1.png" width="260"> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AI_ML_Frontview.png" width="250">
 </p>  
-<p align="center"><b>STM32MP157-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; i.MX_8X-SSK</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
+<p align="center"><b>STM32MP157-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; i.MX_8X-SSK</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;</p>  
 
 
 Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
