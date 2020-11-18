@@ -23,10 +23,11 @@ Two wireless end node kits with the Infineon OPTIGA™ Trust M and
 * ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml.png" width="280">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55.png" width="300"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gaint%20Gecko%2011-LTE%20Security%20starter%20kit.png" width="350">
 </p>  
-<p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
+<p align="center"><b>STM32WB55-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; GG11-LTE-M-SSK</b> &nbsp;&nbsp; </p>  
+  
  
 ### Further Details
 See [product brief]() for a summary of product features and benefits.
