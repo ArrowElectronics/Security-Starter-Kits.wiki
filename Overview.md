@@ -1,18 +1,3 @@
-# Introduction
-The security of connected devices is a growing concern and is now a top priority at every stage of the product design. Security has many aspects and
-breaches can occur along any single point of weakness. A comprehensive approach to device and system security is paramount and requires a thorough understanding of the relevant IoT security standards, security features required to mitigate risks, and implementation details.  
-Arrow has worked closely with several technology suppliers to create a set of solutions that employ ten major security features and take the guesswork out of implementation and reduce your overall time to market. Using an open-source software framework, the Arrow Security Starter Kits integrate readily available wireless evaluation kits and Arrow’s 96Boards compliant single-board computers (SBCs) with Infineon’s OPTIGA™ TPM 2.0 & OPTIGA™ Trust M security solutions and AWS cloud services. Using these kits, device makers can easily add security to their end products while adhering to the latest security standards, including ETSI TS 103 645, NISTIR 8259A, and ISO 27001.
-
-**Arrow Security Starter Kit Platforms Include Four Kits:**  
-
-Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and  
-* Arrow 96Boards SBC with the STM32MP157 MPU  
-* Arrow 96Boards SBC with the i.MX 8X application processor  
-
-Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
-* Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
-* ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
-
 ## Gateways/Edge Compute Solution with Infineon OPTIGA™ Trusted Platform Module (TPM) 2.0  
 These kits use OPTIGA™ TPM 2.0 with AWS services to develop a gateway or edge compute solution enabled with a hardware layer security. They include a Tresor Mezzanine board with the OPTIGA™ TPM 2.0 and the Arrow 96Boards SBCs based on ST Micro STM32MP1 or NXP i.MX 8X processors.  
 
