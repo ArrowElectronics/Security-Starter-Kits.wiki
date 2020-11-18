@@ -81,9 +81,20 @@ This combination includes a Trust M S2GO board, Silicon Labs Giant Gecko 11 boar
 </p>  
 <p align="center"><b>ST Micro STM32WB55  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; Giant Gecko 11 & XBee3 Module</b> &nbsp;&nbsp; </p>  
 
-### Security Features Incorporated in the Gateway/Edge Compute Kits  
+### Security Features Incorporated in the Wireless End Node Kits  
 
 | Security Feature | Implemented Description |
 |-----------------:|:------------------------|
+| Unique device identity | EUI64 is used for unique device identifier. Stored in the OPTIGA™ Trust M |
+| Secure boot | Secure boot is performed in the bootloader |
+| Secure OTA updates | Verified the signed firmware using OPTIGA™ Trust M feature |
+| Secure data (encryption) | Data encrypted and decrypted using the OPTIGA™ Trust M |
+| Device authentication | Device authentication feature enabled in the OPTIGA™ Trust M |
+| Device management (allow/deny) | Performed in AWS cloud |
+| X.509 certificate support | A digital certificate to verify that a public key belongs to the hostname/domain, organization, or individual contained within the certificate. |
+| Isolation of secure firmware from non-secure application | Stored in OPTIGA™ Trust M |
+| Isolation of credentials (keys) in a tamper-resistant element | Stored in OPTIGA™ Trust M |
+| Secure supply chain | Register RootCA in AWS and using RootCA creating the device certificate. Intermediate CA not used. Private key and device certificate are stored in the OPTIGA™ Trust M |  
+
 
 
