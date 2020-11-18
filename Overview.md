@@ -17,7 +17,7 @@ These kits use OPTIGA™ TPM 2.0 with AWS services to develop a gateway or edge 
 
 #### Tresor Mezzanine OPTIGA™ TPM 2.0  
 The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs. It includes the OPTIGA™ SLB9670x TPM 2.0 that supports the following features:  
-<img style="float: right;" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/tresor%20mezzanine%20optiga%20tpm.png" width="250">  
+<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/tresor%20mezzanine%20optiga%20tpm.png" width="250">  
 
 * Compliant to TPM Main Specification, Family "2.0"
 * Hardware and firmware are validated according to FIPS 140-2 Level 2
