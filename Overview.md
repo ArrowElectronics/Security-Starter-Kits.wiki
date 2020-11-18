@@ -27,11 +27,11 @@ The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs.
 * 24 PCRs (SHA-1 or SHA-256)
 * SPI interface  
 
-#### Security Starter Kit with ST Micro STM32MP1 
+#### Security Starter Kit with ST Micro STM32MP1 and Infineon OPTIGA™ TPM 2.0
 STM32MP1 microprocessor includes dual Arm® Cortex® A7 and Cortex® M4 cores and supports the Arm TrustZone® peripherals and active tamper security features.  
   
 
-#### Security Starter Kit with NXP i.MX 8X  
+#### Security Starter Kit with NXP i.MX 8X and Infineon OPTIGA™ TPM 2.0 
 The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated GPU, and VPU. Advanced security features supported by the application processor include AHAB secure and encrypted boot, random number generator, and RSA up to 4096.  
 
 <p align="center">
@@ -67,5 +67,23 @@ Shield2Go (S2GO Board) for OPTIGA™ Trust M offers a unique evaluation experien
 * CC EAL6+ (high) certified high-end security controller — ECC NIST P-256/P-384, RSA® 1024/2048, SHA-256, TRNG/DRNG
 * I2C interface with shielded connection  
 * Hibernate mode for zero power consumption  
+
+
+#### Security Starter Kit with ST Micro STM32WB55 and OPTIGA™ Trust M    
+This combination includes a Trust M S2GO board and the ST Micro P-Nucleo-WB55 EVK. It supports BLE and Bluetooth® 5 connectivity. iOS and Android mobile apps are provided.  
+
+#### Security Starter Kit with Giant Gecko 11, XBee3 Module and OPTIGA™ Trust M 
+This combination includes a Trust M S2GO board, Silicon Labs Giant Gecko 11 board, and XBee3 module for LTE-M connectivity.  
+
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55.png" width="300"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gaint%20Gecko%2011-LTE%20Security%20starter%20kit.png" width="350">
+</p>  
+<p align="center"><b>ST Micro STM32WB55  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; Giant Gecko 11 & XBee3 Module</b> &nbsp;&nbsp; </p>  
+
+### Security Features Incorporated in the Gateway/Edge Compute Kits  
+
+| Security Feature | Implemented Description |
+|-----------------:|:------------------------|
 
 
