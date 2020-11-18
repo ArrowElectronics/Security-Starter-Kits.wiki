@@ -1,4 +1,4 @@
-Please see [Arrow Embedded Security Resources](https://www.arrow.com/en/iot/iot-security/overview) page for Featured products, reference designs, and security services provided by Arrow and our supplier ecosystem.
+Please see [Arrow Embedded Security Resources](https://www.arrow.com/en/iot/iot-security/overview) page.
 
 #### Ordering Information  
 
