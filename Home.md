@@ -9,6 +9,20 @@ Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and
 * Arrow 96Boards SBC with the STM32MP157 MPU  
 * Arrow 96Boards SBC with the i.MX 8X application processor  
 
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml.png" width="280">
+</p>  
+<p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
+
+
 Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
 * Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
 * ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
+
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml.png" width="280">
+</p>  
+<p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
+ 
