@@ -34,5 +34,12 @@ STM32MP1 microprocessor includes dual Arm® Cortex® A7 and Cortex® M4 cores an
 The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated GPU, and VPU. Advanced security features supported by the application processor include AHAB secure and encrypted boot, random number generator, and RSA up to 4096.  
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200">  &nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml.png" width="280"> 
+<figure>
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200">
+<figcaption>STM32MP1</figcaption>
+</figure>
+<figure>
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml.png" width="280">
+<figcaption>i.MX 8X</figcaption> 
+</figure>
 </p> 
