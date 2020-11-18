@@ -96,5 +96,16 @@ This combination includes a Trust M S2GO board, Silicon Labs Giant Gecko 11 boar
 | Isolation of credentials (keys) in a tamper-resistant element | Stored in OPTIGA™ Trust M |
 | Secure supply chain | Register RootCA in AWS and using RootCA creating the device certificate. Intermediate CA not used. Private key and device certificate are stored in the OPTIGA™ Trust M |  
 
+### Further Details
+See [product brief]() for a summary of product features and benefits.
+
+## Next Steps
+Click on the link the corresponds to your product.  
+* [STM32MP1]()  
+* [i.MX 8X]()  
+* [STM32WB55]()  
+* [Mighty Gecko]()  
+
+
 
 
