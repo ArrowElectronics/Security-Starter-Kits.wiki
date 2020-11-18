@@ -24,4 +24,8 @@ The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs.
 * Random Number Generator (RNG) according to NIST SP800-90A
 * Full personalization with Endorsement Key (EK) and EK certificate
 * 24 PCRs (SHA-1 or SHA-256)
-* SPI interface
+* SPI interface  
+
+#### Security Starter Kit with ST STM32MP1  
+<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="250">  
+STM32MP1 microprocessor includes dual Arm® Cortex® A7 and Cortex® M4 cores and supports the Arm TrustZone® peripherals and active tamper security features.
