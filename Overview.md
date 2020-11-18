@@ -12,7 +12,7 @@ Two wireless end node kits with the Infineon OPTIGA™ Trust M and
 * Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
 * ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
 
-### Gateways/Edge Compute Solution with Infineon OPTIGA™ Trusted Platform Module (TPM) 2.0  
+## Gateways/Edge Compute Solution with Infineon OPTIGA™ Trusted Platform Module (TPM) 2.0  
 These kits use OPTIGA™ TPM 2.0 with AWS services to develop a gateway or edge compute solution enabled with a hardware layer security. They include a Tresor Mezzanine board with the OPTIGA™ TPM 2.0 and the Arrow 96Boards SBCs based on ST Micro STM32MP1 or NXP i.MX 8X processors.  
 
 #### Tresor Mezzanine OPTIGA™ TPM 2.0  
@@ -37,4 +37,19 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml.png" width="280">
 </p>  
-<p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>
+<p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
+
+### Security Features Incorporated in the Gateway/Edge Compute Kits  
+
+| Security Feature | Implemented Description |
+|-----------------:|:------------------------|
+| Unique device identity | EUI64 is used for unique device identifier. Stored in the OPTIGA™ TPM 2.0|
+| Secure boot | Software based secure boot feature performed in OPTIGA™ TPM 2.0 |
+| Secure OTA updates | Implemented software-based capability for OTA updates implemented in OPTIGA™ TPM 2.0 | 
+| Secure data (encryption) | Data encrypted and decrypted using the OPTIGA™ TPM 2.0 | 
+| Device authentication | Device authentication feature enabled in the OPTIGA™ TPM2.0 |
+| Device management (allow/deny) | Performed in the AWS cloud |
+| X.509 certificate support | A digital certificate to verify that a public key belongs to the hostname/domain, organization, or individual contained within the certificate. |
+| Isolation of secure firmware from non-secure application | Stored in OPTIGA™ TPM 2.0 |
+| Isolation of credentials (keys) in a tamper-resistant element | Stored in OPTIGA™ TPM 2.0 |
+| Secure supply chain | Register RootCA in AWS and using RootCA creating the device certificate. Intermediate CA not used. Private key and device certificate are stored in the OPTIGA™ TPM 2.0 |  
