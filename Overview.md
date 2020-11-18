@@ -1,6 +1,7 @@
 # Introduction
 The security of connected devices is a growing concern and is now a top priority at every stage of the product design. Security has many aspects and
-breaches can occur along any single point of weakness. A comprehensive approach to device and system security is paramount and requires a thorough understanding of the relevant IoT security standards, security features required to mitigate risks, and implementation details. Arrow has worked closely with several technology suppliers to create a set of solutions that employ ten major security features and take the guesswork out of implementation and reduce your overall time to market. Using an open-source software framework, the Arrow Security Starter Kits integrate readily available wireless evaluation kits and Arrow’s 96Boards compliant single-board computers (SBCs) with Infineon’s OPTIGA™ TPM 2.0 & OPTIGA™ Trust M security solutions and AWS cloud services. Using these kits, device makers can easily add security to their end products while adhering to the latest security standards, including ETSI TS 103 645, NISTIR 8259A, and ISO 27001.
+breaches can occur along any single point of weakness. A comprehensive approach to device and system security is paramount and requires a thorough understanding of the relevant IoT security standards, security features required to mitigate risks, and implementation details.  
+Arrow has worked closely with several technology suppliers to create a set of solutions that employ ten major security features and take the guesswork out of implementation and reduce your overall time to market. Using an open-source software framework, the Arrow Security Starter Kits integrate readily available wireless evaluation kits and Arrow’s 96Boards compliant single-board computers (SBCs) with Infineon’s OPTIGA™ TPM 2.0 & OPTIGA™ Trust M security solutions and AWS cloud services. Using these kits, device makers can easily add security to their end products while adhering to the latest security standards, including ETSI TS 103 645, NISTIR 8259A, and ISO 27001.
 
 **Arrow Security Starter Kit Platforms Include Four Kits:**  
 
@@ -53,3 +54,18 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 | Isolation of secure firmware from non-secure application | Stored in OPTIGA™ TPM 2.0 |
 | Isolation of credentials (keys) in a tamper-resistant element | Stored in OPTIGA™ TPM 2.0 |
 | Secure supply chain | Register RootCA in AWS and using RootCA creating the device certificate. Intermediate CA not used. Private key and device certificate are stored in the OPTIGA™ TPM 2.0 |  
+
+## Wireless End Node Security Kits with OPTIGA™ Trust M  
+These boards support Bluetooth® LE and LTE-M connectivity. Trust M S2GO, which includes the OPTIGA™ Trust M, connects to the ST STM32WB55 EVK or the Silicon Labs Giant Gecko board. Arrow provides Android & iOS based mobile applications, which function as the BLE to WiFi conversion for AWS cloud services connectivity.  
+
+#### Trust M S2GO Board  
+<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Trust%20M%20S2GO%20board_transparent.png" width="90">  
+
+Shield2Go (S2GO Board) for OPTIGA™ Trust M offers a unique evaluation experience for developers building security solutions — the board has one OPTIGA™ Trust M security chip on an easy to handle PCB. It provides a root of trust in the form of a unique X.509 certificate coupled with hardware support to establish a TLS (Transport Layer Security) connection between devices and cloud, forming a robust basis for secured communication. All these features enable the rapid evaluation and development of secure IoT systems.  
+
+**Features**    
+* CC EAL6+ (high) certified high-end security controller — ECC NIST P-256/P-384, RSA® 1024/2048, SHA-256, TRNG/DRNG
+* I2C interface with shielded connection  
+* Hibernate mode for zero power consumption  
+
+
