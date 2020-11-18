@@ -17,7 +17,7 @@ These kits use OPTIGA™ TPM 2.0 with AWS services to develop a gateway or edge 
 
 #### Tresor Mezzanine OPTIGA™ TPM 2.0  
 The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs. It includes the OPTIGA™ SLB9670x TPM 2.0 that supports the following features:  
-<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/tresor%20mezzanine%20optiga%20tpm.png" width="250">  
+<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/tresor%20mezzanine%20optiga%20tpm.png" width="220">  
 
 * Compliant to TPM Main Specification, Family "2.0"
 * Hardware and firmware are validated according to FIPS 140-2 Level 2
@@ -27,14 +27,13 @@ The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs.
 * SPI interface  
 
 #### Security Starter Kit with ST STM32MP1 
-<img  align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200">  
-  
 STM32MP1 microprocessor includes dual Arm® Cortex® A7 and Cortex® M4 cores and supports the Arm TrustZone® peripherals and active tamper security features.  
   
 
 #### Security Starter Kit with NXP i.MX 8X  
-<img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml%20Transparent.png" width="250">  
-
 The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated GPU, and VPU. Advanced security features supported by the application processor include AHAB secure and encrypted boot, random number generator, and RSA up to 4096.  
 
-
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="200">  &nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/ai_ml%20Transparent.png" width="350"> 
+</p> 
