@@ -26,6 +26,17 @@ The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs.
 * 24 PCRs (SHA-1 or SHA-256)
 * SPI interface  
 
-#### Security Starter Kit with ST STM32MP1  
+#### Security Starter Kit with ST STM32MP1 
+
+<img  align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="250">  
+STM32MP1 microprocessor includes dual Arm® Cortex® A7 <br>
+and Cortex® M4 cores and supports the Arm TrustZone® peripherals and <br>
+active tamper security features.  
+
+#### Security Starter Kit with NXP i.MX 8X  
+
 <img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Avenger96.png" width="250">  
-STM32MP1 microprocessor includes dual Arm® Cortex® A7 and Cortex® M4 cores and supports the Arm TrustZone® peripherals and active tamper security features.
+<p align="left" width="350">STM32MP2 microprocessor includes dual Arm® Cortex® A7 and <br>
+Cortex® M4 cores and supports the Arm TrustZone® peripherals and active tamper security features.  
+</p>
+
