@@ -101,7 +101,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 #### File Sharing Setup between Host PC and Avenger96 Board  
 1. **For Linux Host PC**  
-    1. File sharing between Linux Host PC and Avenger96 board can be performed using Secure Shell Transfer Protocol i.e. SCP shown in below example. 
+    1. File sharing between Linux Host PC and Avenger96 board can be performed using Secure Shell Transfer Protocol i.e. SCP shown in below example.  
         <code><b>Linux_Host@dell:~$</b> scp  root@<Avg96_IPAddr>:</code>  
 
     **Note:** The <Avg96_IPAddr> required in the command line, is as shown next to “inet addr” in the screen above. Please note Username (root) Password (root) and IP    
