@@ -36,7 +36,7 @@ Arrow has worked closely with several technology suppliers to create a set of so
 See [product brief]() for a summary of product features and benefits.
 
 ## Next Steps
-Click on the link the corresponds to your product.  
-* [Gateway/Edge Compute kits]()  
-* [Wireless End Node kits]()  
+Find information about Security Starter Kit Platforms.  
+* [Gateway/Edge Compute kits](Gateways-or-Edge-Compute-Kits)  
+* [Wireless End Node kits](Wireless-End-Node-Kits)  
  
