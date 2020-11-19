@@ -30,15 +30,29 @@ The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to pro
 ## Installation Steps  
 ### Hardware setup - Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0  
 
-The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings and SD Card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx][] Section for the Hardware Setup details.  <https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools>
+The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings and SD Card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx]() Section for the Hardware Setup details.  <https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools>
 
 * Connect the power supply and connect MicroUSB cable to HOST PC as shown below:  
-The mezzanine will be mounted on top of the Avenger96 board as shown in below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected.  
+The mezzanine will be mounted on top of the Avenger96 board as shown below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected.  
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1-Hw_Setup.png">
 <br>
 <b>Figure: Hardware Setup</b>
-</p>
+</p>  
+
+## Software setup – Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0
+
+### AWS Account creation and Arrow Cloud Connect tool configuration      
+The items mentioned below are specific to enabling AWS Cloud Services with the Security Starter Kit and only need to be completed once. The output from these configuration steps can be reused to connect other Security Starter Kits to AWS Cloud Services. **These steps must be completed prior to running the included demo.**
+
+1. It is presumed that the user has an AWS Management Console account needed to complete the steps listed below. Otherwise, you will need to create an account; <https://aws.amazon.com/console/>
+
+2. Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.  
+
+The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool.  
+
+The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
+
 
 
