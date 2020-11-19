@@ -35,6 +35,10 @@ The STM32MP1 board is shipped from the factory, pre-configured with the proper S
 * Connect the power supply and connect MicroUSB cable to HOST PC as shown below:  
 The mezzanine will be mounted on top of the Avenger96 board as shown in below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected.  
 
-![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1-Hw_Setup.png) 
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1-Hw_Setup.png">
+<br>
+<b>Figure: Hardware Setup</b>
+</p>
 
 
