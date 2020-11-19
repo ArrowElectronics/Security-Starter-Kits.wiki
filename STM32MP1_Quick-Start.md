@@ -159,10 +159,10 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 3. Add OPTIGA™ TPM 2.0 Generated Device Certificate to Registered CA  
     1. Copy the content of Gateway device certificate using below command  
 
-        `root@stm32mp1-av96:~# cat /IoT Greengrass/certs/aws_device_cert.pem`  
-                                              `* "-----BEGIN CERTIFICATE-----\n"\`  
-                                               `* "...base64 data...\n"\`  
-                                                              `* "-----END CERTIFICATE-----\n"`  
+        <code><b>root@stm32mp1-av96:~#</b> cat /IoT Greengrass/certs/aws_device_cert.pem</code>   
+           &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>* "-----BEGIN CERTIFICATE-----\n"&bsol;</code>  
+           &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>* "...base64 data...\n"&#92;</code>  
+           &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>"-----END CERTIFICATE-----\n"</code>    
 
         And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”  
 
@@ -179,11 +179,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 1. Collect the Gateway MAC Address using below command on Avenger96 Board using minicom console on Linux PC or putty in case of Windows Host.  
 
 
-   `root@stm32mp1-av96:~# ifconfig wlan0 | grep -i HWaddr`  
-
-<pre>
-<b>root@stm32mp1-av96:~#</b> ifconfig wlan0 | grep -i HWaddr
-</pre>
+   <code><b>root@stm32mp1-av96:~#</b> ifconfig wlan0 | grep -i HWaddr</code>  
 
 
 
