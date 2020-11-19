@@ -56,7 +56,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 1. Install console application **Minicom** on Linux PC 
 2. On Linux PC, open Minicom in the Linux PC. (For debugging purpose)  
-`Linux_PC:~$ sudo  minicom -s`
+    <code><b>Linux_PC:~$</b> sudo  minicom -s</code>
 
 3. Set baud rate and other setting as per below  
   a. Baud rate 115200  
@@ -86,7 +86,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 1. To connect with Wi-Fi access point, execute the below command from minicom terminal (Linux Host) or Putty (Windows Host) console application.  
     1. Once the terminal window open’s, if you don’t see a command line, then hit enter.  
-        `root@stm32mp1-av96:~# ./SSK_Suit_Configuration/wifi_avg.sh`  
+        <code><b>root@stm32mp1-av96:~#</b> ./SSK_Suit_Configuration/wifi_avg.sh</code>  
 
     **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.  
 
@@ -94,14 +94,15 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 
 2. Verify the IP address using below command to ensure that the Host PC and Avenger96 board are in the same network. This is needed in next steps for copying the data.  
-`root@stm32mp1-av96:~# ifconfig wlan0`  
-<br>  <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/IP%20Address-Minicom%20console.png">
+    <code><b>root@stm32mp1-av96:~#</b> ifconfig wlan0</code>  
+
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/IP%20Address-Minicom%20console.png">
 
 
 #### File Sharing Setup between Host PC and Avenger96 Board  
 1. **For Linux Host PC**  
     1. File sharing between Linux Host PC and Avenger96 board can be performed using Secure Shell Transfer Protocol i.e. SCP shown in below example. 
-        `Linux_Host@dell:~$ scp  root@<Avg96_IPAddr>:`  
+        <code><b>Linux_Host@dell:~$</b> scp  root@<Avg96_IPAddr>:</code>  
 
     **Note:** The <Avg96_IPAddr> required in the command line, is as shown next to “inet addr” in the screen above. Please note Username (root) Password (root) and IP    
 
@@ -130,7 +131,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
         <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20Account-registration%20code.png" width="600">  
 
     2. Run the Generate_Verification_Cert.sh script.  
-    `root@stm32mp1-av96:~# ./SSK_AWS_Demo/Generate_Verification_Cert.sh`  
+        <code><b>root@stm32mp1-av96:~#</b> ./SSK_AWS_Demo/Generate_Verification_Cert.sh</code>  
 
     3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:  
 
@@ -139,8 +140,8 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
     4. Copy “/IoT Greengrass/certs/rootCA.pem” and “/IoT Greengrass/certs/verificationCert.crt” from Avenger96 board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](#Wi-Fi-Setup-Avenger96-Board)  
 
         **Linux :**  
-        `root@stm32mp1-av96:~# scp /IoT Greengrass/certs/rootCA.pem  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH`  
-        `root@stm32mp1-av96:~# scp /IoT Greengrass/certs/verificationCert.crt  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH`  
+        <code><b>root@stm32mp1-av96:~#</b> scp /IoT Greengrass/certs/rootCA.pem  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
+        <code><b>root@stm32mp1-av96:~#</b> scp /IoT Greengrass/certs/verificationCert.crt  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
 
         **Windows:**   
         Use the “WINSCP” tool to copy the files from Avenger96 boards to Windows host PC.  
