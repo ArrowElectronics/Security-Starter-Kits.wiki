@@ -1,4 +1,4 @@
-## Menu  
+# Menu  
 
 * [Security Starter Kits][home]  
 * [Gateway Kits][gateway-kits]
