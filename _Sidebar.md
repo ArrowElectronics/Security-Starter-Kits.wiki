@@ -14,3 +14,5 @@
 [gateway-kits]: Gateways-or-Edge-Compute-Kits
 [STM32MP1]: STM32MP1
 
+[node-kits]: Wireless-End-Node-Kits
+[order-info]: Ordering-Information
