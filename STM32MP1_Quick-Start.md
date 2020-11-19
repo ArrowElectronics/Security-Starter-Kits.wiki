@@ -21,6 +21,10 @@ Below are the list of Hardware and software needed to enable demonstration of th
 
 The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to provide a secure, hardware-based gateway/edge compute device. This integration ensures the use of private key to establish device identity, which is securely stored in tamper-proof hardware devices, which prevents the device from being compromised, impersonated and other malicious activities.  
 
-<img align="center" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1%20-%20Hw_Config.png" width="700">  
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1%20-%20Hw_Config.png">
+<br>
+<b>Figure: Hardware Configuration</b>
+</p> 
 
 
