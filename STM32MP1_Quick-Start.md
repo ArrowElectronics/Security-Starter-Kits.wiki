@@ -27,12 +27,14 @@ The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to pro
 <b>Figure: Hardware Configuration</b>
 </p>  
 
-## INSTALLATION STEPS  
+## Installation Steps  
 ### Hardware setup - Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0  
 
 The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings and SD Card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the Developer_Guide_STM32MP1_SSK.docx Section 3.1 for the Hardware Setup details.  <https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools>
 
 * Connect the power supply and connect MicroUSB cable to HOST PC as shown below:  
-The mezzanine will be mounted on top of the Avenger96 board as shown in below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected. 
+The mezzanine will be mounted on top of the Avenger96 board as shown in below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected.  
+
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1-Hw_Setup.png) 
 
 
