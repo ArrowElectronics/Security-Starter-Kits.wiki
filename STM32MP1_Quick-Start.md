@@ -114,17 +114,25 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login-Winscp.png)  
     4. Once user is connected to board, the files can be transferred using drag-and-drop feature from left to right pane.  
 
-        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/File%20transfer%20panes-Winscp.png)
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/File%20transfer%20panes-Winscp.png)  
 
- 
+### CA Registration on SSK Cloud Connect  
 
+Open the SSK Cloud connect tool using the newly created URL and login credentials for the SSK Cloud Connect EC2 instance, as outlined in section [AWS Account creation and Arrow Cloud Connect tool configuration](#AWS-Account-creation-and-Arrow-Cloud-Connect-tool-configuration);  
 
+1. Login to the SSK Cloud Connect Provided with your AWS Active Credentials.  
 
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login-SSK%20Cloud.png)  
 
+2. Register Intermediate ROOTCA with AWS Account  
+    1. User will need AWS Account registration code. To do so, collect from the SSK Cloud Connect >> Option >> Settings >> Registration code.  
 
+        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20Account-registration%20code.png" width="600">  
 
+    2. Run the Generate_Verification_Cert.sh script.  
+    `root@stm32mp1-av96:~# ./SSK_AWS_Demo/Generate_Verification_Cert.sh`  
 
-
+    3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:   
 
 
 
