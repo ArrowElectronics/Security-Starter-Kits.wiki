@@ -132,7 +132,63 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
     2. Run the Generate_Verification_Cert.sh script.  
     `root@stm32mp1-av96:~# ./SSK_AWS_Demo/Generate_Verification_Cert.sh`  
 
-    3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:   
+    3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Generate_verification-script.png)  
+
+    4. Copy “/IoT Greengrass/certs/rootCA.pem” and “/IoT Greengrass/certs/verificationCert.crt” from Avenger96 board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](#Wi-Fi-Setup-Avenger96-Board)  
+
+        **Linux :**  
+        `root@stm32mp1-av96:~# scp /IoT Greengrass/certs/rootCA.pem  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH`  
+        `root@stm32mp1-av96:~# scp /IoT Greengrass/certs/verificationCert.crt  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH`  
+
+        **Windows:**   
+        Use the “WINSCP” tool to copy the files from Avenger96 boards to Windows host PC.  
+
+    5. Upload the CA certificate (rootCA.pem) and verification certificate (verificationCert.crt), SSK  cloud connect >> Certificate >> Register CA on SSK Cloud Connect. This will get the notification “CA Certificate registered successfully”.  
+
+        **Note:** This step may produce an “error” but will continue to function properly, if the board CA certificate was previously uploaded and registered.  
+
+        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Certificates-register-SSK%20cloud.png" width="624">  
+     
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/CA%20Certificate-registered-SSK%20cloud.png)  
+  
+
+    > **Note:** Please save CA Certificate Number in the Notepad, this will be needed for the next steps  
+
+3. Add OPTIGA™ TPM 2.0 Generated Device Certificate to Registered CA  
+    1. Copy the content of Gateway device certificate using below command  
+
+        `root@stm32mp1-av96:~# cat /IoT Greengrass/certs/aws_device_cert.pem`  
+                                              `* "-----BEGIN CERTIFICATE-----\n"\`  
+                                               `* "...base64 data...\n"\`  
+                                                              `* "-----END CERTIFICATE-----\n"`  
+
+        And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”  
+
+        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Device%20Certificate-SSK%20cloud.png" width="624">  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Device%20Certificate-registered-SSK%20cloud.png)  
+
+    > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to group  
+
+
+### Demo Setup  
+#### AWS Traffic Light Demo configuration  
+
+1. Collect the Gateway MAC Address using below command on Avenger96 Board using minicom console on Linux PC or putty in case of Windows Host.  
+
+
+   `root@stm32mp1-av96:~# ifconfig wlan0 | grep -i HWaddr`  
+
+<pre>
+<b>root@stm32mp1-av96:~#</b> ifconfig wlan0 | grep -i HWaddr
+</pre>
+
+
+
+
+ 
 
 
 
