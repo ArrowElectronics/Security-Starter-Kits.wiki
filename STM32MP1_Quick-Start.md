@@ -73,26 +73,55 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 #### Software Setup on Windows Host PC (For Windows Users)  
 
 1. Install console application Putty on Windows Host PC  
+ 
 2. Open the Host PC Device Manager and make note of the COM Port assigned for the USB connection, as shown below  
-<p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/COM%20Port-USB%20Connection.png">
-</p>  
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/COM%20Port-USB%20Connection.png)    
+
 3. Open Putty application and set the parameters as shown below.  
-<br>  <u>Note:</u> Set the COM port using the one assigned by the Device Manager in step #2.  
-<br>  <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Putty%20application.png">
-</p>  
+  **Note:** Set the COM port using the one assigned by the Device Manager in step #2.  
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Putty%20application.png)  
 
 
 #### Wi-Fi Setup Avenger96 Board
 
 1. To connect with Wi-Fi access point, execute the below command from minicom terminal (Linux Host) or Putty (Windows Host) console application.  
-  a. Once the terminal window open’s, if you don’t see a command line, then hit enter.  
-  `root@stm32mp1-av96:~# ./SSK_Suit_Configuration/wifi_avg.sh`  
-<br>  **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.  
-<p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Wi-Fi%20SSID-Minicom%20console.png">
-</p>  
+    1. Once the terminal window open’s, if you don’t see a command line, then hit enter.  
+        `root@stm32mp1-av96:~# ./SSK_Suit_Configuration/wifi_avg.sh`  
+
+    **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.  
+
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Wi-Fi%20SSID-Minicom%20console.png" width="600">  
+
+
+2. Verify the IP address using below command to ensure that the Host PC and Avenger96 board are in the same network. This is needed in next steps for copying the data.  
+`root@stm32mp1-av96:~# ifconfig wlan0`  
+<br>  <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/IP%20Address-Minicom%20console.png">
+
+
+#### File Sharing Setup between Host PC and Avenger96 Board  
+1. **For Linux Host PC**  
+    1. File sharing between Linux Host PC and Avenger96 board can be performed using Secure Shell Transfer Protocol i.e. SCP shown in below example. 
+        `Linux_Host@dell:~$ scp  root@<Avg96_IPAddr>:`  
+
+    **Note:** The <Avg96_IPAddr> required in the command line, is as shown next to “inet addr” in the screen above. Please note Username (root) Password (root) and IP    
+
+2. **For Windows Host PC**  
+    1. File sharing between Windows Host PC and AI_ML board can be performed using **Winscp** tool.  
+        **Note:** The Winscp tool can be downloaded from the link: <https://winscp.net/eng/download.php>  
+    2. Double-click on Winscp icon to start the application.  
+    3. Please enter board’s IP address (“inet addr” notated in yellow above), Username (root) and Password (root-optional) and press “Login” to connect with the Avenger96 Board.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login-Winscp.png)  
+    4. Once user is connected to board, the files can be transferred using drag-and-drop feature from left to right pane.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/File%20transfer%20panes-Winscp.png)
+
+ 
+
+
+
+
+
 
 
 
