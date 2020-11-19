@@ -54,7 +54,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 #### Software Setup on Linux Host PC (For Linux Users)
 
-1. Install console application Minicom on Linux PC 
+1. Install console application **Minicom** on Linux PC 
 2. On Linux PC, open Minicom in the Linux PC. (For debugging purpose)  
 `Linux_PC:~$ sudo  minicom -s`
 
@@ -67,7 +67,34 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 4. After the Avenger96 board boots up, it will display below login console on minicom terminal on Linux PC. 
 5. Username for board is “root” without any password (if asked for)  
-<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login%20Console-Minicom-Linux.jpg)
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login%20Console-Minicom-Linux.jpg)  
+
+
+#### Software Setup on Windows Host PC (For Windows Users)  
+
+1. Install console application Putty on Windows Host PC  
+2. Open the Host PC Device Manager and make note of the COM Port assigned for the USB connection, as shown below  
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/COM%20Port-USB%20Connection.png">
+</p>  
+3. Open Putty application and set the parameters as shown below.  
+<br>  <u>Note:</u> Set the COM port using the one assigned by the Device Manager in step #2.  
+<br>  <p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Putty%20application.png">
+</p>  
+
+
+#### Wi-Fi Setup Avenger96 Board
+
+1. To connect with Wi-Fi access point, execute the below command from minicom terminal (Linux Host) or Putty (Windows Host) console application.  
+  a. Once the terminal window open’s, if you don’t see a command line, then hit enter.  
+  `root@stm32mp1-av96:~# ./SSK_Suit_Configuration/wifi_avg.sh`  
+<br>  **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.  
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Wi-Fi%20SSID-Minicom%20console.png">
+</p>  
+
+
 
 
 
