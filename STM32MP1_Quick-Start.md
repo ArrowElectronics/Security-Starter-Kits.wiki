@@ -49,10 +49,26 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 1. It is presumed that the user has an AWS Management Console account needed to complete the steps listed below. Otherwise, you will need to create an account; <https://aws.amazon.com/console/>
 
 2. Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.  
+<br>  The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool.  
+<br>  The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
 
-The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool.  
+#### Software Setup on Linux Host PC (For Linux Users)
 
-The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
+1. Install console application Minicom on Linux PC 
+2. On Linux PC, open Minicom in the Linux PC. (For debugging purpose)  
+`Linux_PC:~$ sudo  minicom -s`
+
+3. Set baud rate and other setting as per below  
+  a. Baud rate 115200  
+  b. Parity none  
+  c. hardware flow control/software flow control none  
+  d. Serial device /dev/ttyUSB0  
+  e. **save the setup as dfl**  
+
+4. After the Avenger96 board boots up, it will display below login console on minicom terminal on Linux PC. 
+5. Username for board is “root” without any password (if asked for)  
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login%20Console-Minicom-Linux.jpg)
+
 
 
 
