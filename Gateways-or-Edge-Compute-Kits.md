@@ -31,6 +31,8 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 </p>  
 <p align="center"><b>ST Micro STM32MP1  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; NXP i.MX 8X</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
 
+<br>  
+
 ### Security Features Incorporated in the Gateway/Edge Compute Kits  
 
 | Security Feature | Implemented Description |
