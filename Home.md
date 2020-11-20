@@ -29,9 +29,11 @@ Arrow has worked closely with several technology suppliers to create a set of so
 </p>  
 <p align="center"><b>STM32WB55-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; GG11-LTE-M-SSK</b> &nbsp;&nbsp; </p>  
 
+<br>   
+
 ## Security Features Supported by the Arrow Security Starter Kits    
 
-![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Security%20Features%20Supported%20by%20the%20Arrow%20Security%20Starter%20Kits.png)
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Security%20Features%20Supported%20by%20the%20Arrow%20Security%20Starter%20Kits.png)
   
  
 ### Further Details
