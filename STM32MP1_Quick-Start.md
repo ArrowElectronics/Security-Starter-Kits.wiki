@@ -179,8 +179,88 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
 1. Collect the Gateway MAC Address using below command on Avenger96 Board using minicom console on Linux PC or putty in case of Windows Host.  
 
+    <code><b>root@stm32mp1-av96:~#</b> ifconfig wlan0 | grep -i HWaddr</code> 
+ 
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gateway%20MAC%20address-Minicom.png" width="624">  
 
-   <code><b>root@stm32mp1-av96:~#</b> ifconfig wlan0 | grep -i HWaddr</code>  
+2. Open the STM32MP1-SSK demo page. Go to SSK Cloud Connect >> Demo >> STM32MP1-SSK  
+3. Press on “Setup” button.  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-STM32MP1.png)  
+
+4. Enter the MAC address and select Device Certificate (Saved certificate as defined in Section [CA Registration on SSK Cloud Connect](#CA-Registration-on-SSK-Cloud-Connect)).
+
+5. Press Click “Setup” button  
+
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-STM32MP1-SSK.png" width="624">     
+
+6. Please see the dialog window as shown below, and download the Avenger-setup.zip file as shown below:  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Download-Avenger-setup-file.png)  
+
+    * **Unzip within Linux**  
+        <code><b>Linux_PC:~$</b> unzip Avenger-setup.zip</code>  
+
+        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/unzip-avenger-setup-file-linux.png" width="624">  
+
+    * **Unzip within Windows**  
+        Use Winzip or another favorite tool  
+
+7. You will need to check the OPTIGA™ TPM 2.0 silicon soldered in your kit, using the command below. This information is required in the next step.  
+
+    <code><b>root@stm32mp1-av96:~#</b> p11tool --list-token-urls</code>  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Optiga-solder-check.png)  
+
+    **Note:**Difference in the silicon part number prefix mentioned above;  
+    &emsp;&emsp; &emsp;  * SLB (Commercial Temp grade)  
+    &emsp;&emsp; &emsp;  * SLM (Industrial Temp grade)  
+
+
+8. Edit the config.json file with the appropriate silicon that was provided in step #7. This file will be found in the directory you recently created when unzipping the Avenger-setup.zip;   
+/IoT Greengrass/config/config.json  
+
+    **Note:** The user can use the following methods to edit the file;  
+
+        1. From the Windows command prompt, type;  notepad config.json and make the change show below.  
+
+        2. The “vi” command is referenced and used below, but you can use any Editor to perform the same function.  
+ 
+    <pre><b>root@stm32mp1-av96:~#</b> vi /IoT Greengrass/config/config.json   
+    "principals" : {
+      "IoTCertificate" : {
+        "privateKeyPath" : "pkcs11:model=SLB9670;manufacturer=Infineon;token=IoT Greengrass;object=greenkey;type=private;pin-valu,
+        "certificatePath" : "file:///IoT Greengrass/certs/aws_device_cert.pem"
+      }
+    },</pre>
+
+
+9.	The unzipped file contains the GG_Trafic_Light and GG_Switch certificates and key. The user needs to copy all the files to the Avenger96 board as mentioned below using commands or use winscp for Windows Host mentioned in section 2.2.4:
+
+Linux:
+
+Linux_PC:~$ scp GG_TrafficLight/*   root@<AV96_IPAddr>:/home/root/SSK_AWS_Demo/
+Linux_PC:~$ scp GG_Switch/*   root@< AV96_IPAddr>:/home/root/SSK_AWS_Demo/
+Linux_PC:~$ scp Demo.config   root@< AV96_IPAddr>:/home/root/SSK_AWS_Demo/
+Linux_PC:~$ scp config.json   root@< AV96_IPAddr>:/IoT Greengrass/config/
+
+
+Windows: 
+
+1.	Use the “WINSCP” tool to copy ONLY the files contained in the directory (not the entire directory) from the GG_TrafficLight and GG_Switch directories on the Windows host PC to Avenger96 Board directory here; SSK_AWS_Demo.
+2.	Use the “WINSCP” tool to copy the files;   Demo.config and config.json to the SSE_AWS_Demo directory on the Avenger96 board.
+
+2.4.2	Deploying IoT Greengrass Group
+1.	Run the IoT Greengrass demo on STM32MP157-SSK using the command below, before moving to the next step.
+
+root@stm32mp1-av96:~# ./IoT Greengrass/ggc/core/IoT Greengrassd start
+
+2.	Go to SSK Cloud Connect  >> Group >> Gateway_Avenger96 >> Deployments, choose Deploy Option Provided
+
+
+
+
+ 
 
 
 
