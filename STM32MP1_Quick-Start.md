@@ -304,3 +304,19 @@ In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_
     <code><b>root@stm32mp1-av96:~#</b> reboot -f</code>  
 
     ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32MP1-SSK_reset.png)  
+
+### Demo Inference  
+
+Security Stater kit with STM32MP1 and OPTIGA™ TPM 2.0 Demo provides an example and showcases the below listed functionalities:   
+1. AWS Provisioning – Secure AWS Device Provisioning using OPTIGA™ TPM 2.0 chip to securely store the Gateway Device Certificate and Keys.  
+2. AWS Authentication – Secure OPTIGA™ TPM 2.0 chip stores the Gateway Device Certificate, which is authenticated with AWS Intermediate ROOTCA.  
+3. Secure Communication – Using OPTIGA™ TPM 2.0 securely communicated between AWS and Avenger96 gateway by storing the session credentials.  
+4. AWS IoT Greengrass – Enabled AWS IoT Greengrass feature in the Avenger96 gateway for device Shadow Service.  
+5. Secure Boot – Enabled secure boot features on the Avenger96 Gateway Board.  
+6. Measure boot – Using OPTIGA™ TPM 2.0, Gateway is verifying the boot sequence.    
+
+**Note:** For more details about all above functionalities, please refer the following documents, located here; <https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools>  
+
+* Developer_Guide_STM32MP1_SSK.docx   
+* Security Starter Kit Cloud Connect Installation & Setup Guide.docx  
+* Security Starter Kit Cloud Connect Users Guide.docx  
