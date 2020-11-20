@@ -59,7 +59,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 3. Set baud rate and other setting as per below  
   a. Baud rate 115200  
   b. Parity none  
-  c. hardware flow control/software flow control none  
+  c. Hardware flow control/software flow control none  
   d. Serial device /dev/ttyUSB0  
   e. **save the setup as dfl**  
 
