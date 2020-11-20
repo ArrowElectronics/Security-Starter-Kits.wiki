@@ -1,7 +1,7 @@
 # Menu  
 
 * [Security Starter Kits][home]  
-* [Gateway Kits][gateway-kits]
+* [Gateway/Edge Compute Kits][gateway-kits]
   * [STM32MP1][STM32MP1]
   * [i.MX 8X][iMX8X]
 * [Wireless End Node Kits][node-kits]
