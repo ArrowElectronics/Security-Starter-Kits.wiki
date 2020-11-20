@@ -11,6 +11,11 @@ Shield2Go (S2GO Board) for OPTIGA™ Trust M offers a unique evaluation experien
 * I2C interface with shielded connection  
 * Hibernate mode for zero power consumption  
 
+<br>  
+
+<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Wireless%20End%20Node%20Solutions.png"><br> <b>Figure: Wireless End Node Solutions</b></p>  
+
+<br>  
 
 #### Security Starter Kit with ST Micro STM32WB55 and OPTIGA™ Trust M    
 This combination includes a Trust M S2GO board and the ST Micro P-Nucleo-WB55 EVK. It supports BLE and Bluetooth® 5 connectivity. iOS and Android mobile apps are provided.  
@@ -23,6 +28,8 @@ This combination includes a Trust M S2GO board, Silicon Labs Giant Gecko 11 boar
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gaint%20Gecko%2011-LTE%20Security%20starter%20kit.png" width="350">
 </p>  
 <p align="center"><b>ST Micro STM32WB55  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; Giant Gecko 11 & XBee3 Module</b> &nbsp;&nbsp; </p>  
+
+<br>  
 
 ### Security Features Incorporated in the Wireless End Node Kits  
 
