@@ -30,6 +30,10 @@ Arrow has worked closely with several technology suppliers to create a set of so
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gaint%20Gecko%2011-LTE%20Security%20starter%20kit.png" width="350">
 </p>  
 <p align="center"><b>STM32WB55-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; GG11-LTE-M-SSK</b> &nbsp;&nbsp; </p>  
+
+### Security Features Supported by the Arrow Security Starter Kits  
+
+
   
  
 ### Further Details
