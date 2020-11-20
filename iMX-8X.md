@@ -8,4 +8,4 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 
 
 ## Next Steps  
-Find the running **Security Starter Kit with NXP i.MX 8X and OPTIGA™ TPM 2.0** demo information in [Quick start]() 
+Find the running **Security Starter Kit with i.MX 8X and OPTIGA™ TPM 2.0** demo information in [Quick start]() 
