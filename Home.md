@@ -19,8 +19,6 @@ Arrow has worked closely with several technology suppliers to create a set of so
 
 <br>  
 
-
-
 * Two wireless end node kits with the Infineon OPTIGA™ Trust M and  
   * ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions  
   * Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
@@ -33,7 +31,7 @@ Arrow has worked closely with several technology suppliers to create a set of so
 
 ### Security Features Supported by the Arrow Security Starter Kits  
 
-
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Security%20Features%20Supported%20by%20the%20Arrow%20Security%20Starter%20Kits.png)
   
  
 ### Further Details
