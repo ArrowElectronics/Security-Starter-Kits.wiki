@@ -1,11 +1,9 @@
 # Quick Start of Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0  
 
-## Introduction  
-
 This page will provide AWS IoT Greengrass Demo running on the Avenger96 using the Infineon OPTIGA™ TPM 2.0 (Infineon SLB9670 or SLM9670). This demo showcases the security features and functionality of provisioning, authentication, and secure communication between the STM32MP157 and the Cloud via WiFi with AWS IoT Greengrass.  
 
 
-### Prerequisite
+## Prerequisite
 
 Below are the list of Hardware and software needed to enable demonstration of the AWS IoT Greengrass and OPTIGA™ TPM 2.0 security, 
 * Security Starter Kit Setup will require following 
@@ -17,7 +15,7 @@ Below are the list of Hardware and software needed to enable demonstration of th
 * Linux PC with Minicom OR Windows PC with Putty 
 * Internet connectivity (Wi-Fi/Ethernet) of Board and Host PC should be on same Network.  
 
-### Scope of Detailed Design
+## Scope of Detailed Design
 
 The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to provide a secure, hardware-based gateway/edge compute device. This integration ensures the use of private key to establish device identity, which is securely stored in tamper-proof hardware devices, which prevents the device from being compromised, impersonated and other malicious activities.  
 
@@ -27,8 +25,8 @@ The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to pro
 <b>Figure: Hardware Configuration</b>
 </p>  
 
-## Installation Steps  
-### Hardware setup - Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0  
+# Installation Steps  
+## Hardware setup - Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0  
 
 The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings and SD Card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx]() Section for the Hardware Setup details.  <https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools>
 
@@ -41,9 +39,9 @@ The mezzanine will be mounted on top of the Avenger96 board as shown below. When
 <b>Figure: Hardware Setup</b>
 </p>  
 
-### Software setup – Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0
+## Software setup – Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0
 
-#### AWS Account creation and Arrow Cloud Connect tool configuration      
+### AWS Account creation and Arrow Cloud Connect tool configuration      
 The items mentioned below are specific to enabling AWS Cloud Services with the Security Starter Kit and only need to be completed once. The output from these configuration steps can be reused to connect other Security Starter Kits to AWS Cloud Services. **These steps must be completed prior to running the included demo.**
 
 1. It is presumed that the user has an AWS Management Console account needed to complete the steps listed below. Otherwise, you will need to create an account; <https://aws.amazon.com/console/>
@@ -52,7 +50,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 <br>  The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool.  
 <br>  The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
 
-#### Software Setup on Linux Host PC (For Linux Users)
+### Software Setup on Linux Host PC (For Linux Users)
 
 1. Install console application **Minicom** on Linux PC 
 2. On Linux PC, open Minicom in the Linux PC. (For debugging purpose)  
@@ -70,7 +68,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login%20Console-Minicom-Linux.jpg)  
 
 
-#### Software Setup on Windows Host PC (For Windows Users)  
+### Software Setup on Windows Host PC (For Windows Users)  
 
 1. Install console application Putty on Windows Host PC  
  
@@ -82,7 +80,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Putty%20application.png)  
 
 
-#### Wi-Fi Setup Avenger96 Board
+### Wi-Fi Setup Avenger96 Board
 
 1. To connect with Wi-Fi access point, execute the below command from minicom terminal (Linux Host) or Putty (Windows Host) console application.  
     1. Once the terminal window open’s, if you don’t see a command line, then hit enter.  
@@ -99,7 +97,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
     <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/IP%20Address-Minicom%20console.png">
 
 
-#### File Sharing Setup between Host PC and Avenger96 Board  
+### File Sharing Setup between Host PC and Avenger96 Board  
 1. **For Linux Host PC**  
     1. File sharing between Linux Host PC and Avenger96 board can be performed using Secure Shell Transfer Protocol i.e. SCP shown in below example.  
         <code><b>Linux_Host@dell:~$</b> scp  root@<Avg96_IPAddr>:</code>  
@@ -117,7 +115,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/File%20transfer%20panes-Winscp.png)  
 
-### CA Registration on SSK Cloud Connect  
+## CA Registration on SSK Cloud Connect  
 
 Open the SSK Cloud connect tool using the newly created URL and login credentials for the SSK Cloud Connect EC2 instance, as outlined in section [AWS Account creation and Arrow Cloud Connect tool configuration](#AWS-Account-creation-and-Arrow-Cloud-Connect-tool-configuration);  
 
@@ -174,8 +172,8 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
     > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to group  
 
 
-### Demo Setup  
-#### AWS Traffic Light Demo configuration  
+## Demo Setup  
+### AWS Traffic Light Demo configuration  
 
 1. Collect the Gateway MAC Address using below command on Avenger96 Board using minicom console on Linux PC or putty in case of Windows Host.  
 
@@ -211,61 +209,98 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
     <code><b>root@stm32mp1-av96:~#</b> p11tool --list-token-urls</code>  
 
     ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Optiga-solder-check.png)  
-
-    **Note:**Difference in the silicon part number prefix mentioned above;  
-    &emsp;&emsp; &emsp;  * SLB (Commercial Temp grade)  
-    &emsp;&emsp; &emsp;  * SLM (Industrial Temp grade)  
+   
+    **Note:** 
+    Difference in the silicon part number prefix mentioned above;  
+    * SLB (Commercial Temp grade)  
+    * SLM (Industrial Temp grade)
 
 
 8. Edit the config.json file with the appropriate silicon that was provided in step #7. This file will be found in the directory you recently created when unzipping the Avenger-setup.zip;   
-/IoT Greengrass/config/config.json  
+_/IoT Greengrass/config/config.json _ 
 
-    **Note:** The user can use the following methods to edit the file;  
-
-        1. From the Windows command prompt, type;  notepad config.json and make the change show below.  
-
-        2. The “vi” command is referenced and used below, but you can use any Editor to perform the same function.  
+    **Note:** The user can use the following methods to edit the file;    
+    1. From the Windows command prompt, type;  **notepad config.json** and make the change show below.  
+    2. The “vi” command is referenced and used below, but you can use any Editor to perform the same function.  
  
     <pre><b>root@stm32mp1-av96:~#</b> vi /IoT Greengrass/config/config.json   
     "principals" : {
       "IoTCertificate" : {
-        "privateKeyPath" : "pkcs11:model=SLB9670;manufacturer=Infineon;token=IoT Greengrass;object=greenkey;type=private;pin-valu,
+        "privateKeyPath" : "pkcs11:model=<b>SLB9670</b>;manufacturer=Infineon;token=IoT Greengrass;object=greenkey;type=private;pin-valu,
         "certificatePath" : "file:///IoT Greengrass/certs/aws_device_cert.pem"
       }
     },</pre>
 
 
-9.	The unzipped file contains the GG_Trafic_Light and GG_Switch certificates and key. The user needs to copy all the files to the Avenger96 board as mentioned below using commands or use winscp for Windows Host mentioned in section 2.2.4:
+9. The unzipped file contains the GG_Trafic_Light and GG_Switch certificates and key. The user needs to copy all the files to the Avenger96 board as mentioned below using commands or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](Wi-Fi-Setup-Avenger96-Board):
 
-Linux:
+    **Linux:**  
+    <pre>
+    <b>Linux_PC:~$</b> scp GG_TrafficLight/*   root@<AV96_IPAddr>:/home/root/SSK_AWS_Demo/  
+    <b>Linux_PC:~$</b> scp GG_Switch/*   root@< AV96_IPAddr>:/home/root/SSK_AWS_Demo/  
+    <b>Linux_PC:~$</b> scp Demo.config   root@< AV96_IPAddr>:/home/root/SSK_AWS_Demo/  
+    <b>Linux_PC:~$</b> scp config.json   root@< AV96_IPAddr>:/IoT Greengrass/config/</pre>  
 
-Linux_PC:~$ scp GG_TrafficLight/*   root@<AV96_IPAddr>:/home/root/SSK_AWS_Demo/
-Linux_PC:~$ scp GG_Switch/*   root@< AV96_IPAddr>:/home/root/SSK_AWS_Demo/
-Linux_PC:~$ scp Demo.config   root@< AV96_IPAddr>:/home/root/SSK_AWS_Demo/
-Linux_PC:~$ scp config.json   root@< AV96_IPAddr>:/IoT Greengrass/config/
+    **Windows:**  
+    1. Use the “WINSCP” tool to copy ONLY the files contained in the directory (not the entire directory) from the GG_TrafficLight and GG_Switch directories on the Windows host PC to Avenger96 Board directory here; SSK_AWS_Demo.  
+    2. Use the “WINSCP” tool to copy the files;   Demo.config and config.json to the SSE_AWS_Demo directory on the Avenger96 board.  
 
+### Deploying IoT Greengrass Group  
 
-Windows: 
+1. Run the IoT Greengrass demo on STM32MP157-SSK using the command below, before moving to the next step.  
 
-1.	Use the “WINSCP” tool to copy ONLY the files contained in the directory (not the entire directory) from the GG_TrafficLight and GG_Switch directories on the Windows host PC to Avenger96 Board directory here; SSK_AWS_Demo.
-2.	Use the “WINSCP” tool to copy the files;   Demo.config and config.json to the SSE_AWS_Demo directory on the Avenger96 board.
+    <code><b>root@stm32mp1-av96:~#</b> ./IoT Greengrass/ggc/core/IoT Greengrassd start</code>  
 
-2.4.2	Deploying IoT Greengrass Group
-1.	Run the IoT Greengrass demo on STM32MP157-SSK using the command below, before moving to the next step.
+2. Go to SSK Cloud Connect  >> Group >> Gateway_Avenger96 >> Deployments, choose Deploy Option Provided  
 
-root@stm32mp1-av96:~# ./IoT Greengrass/ggc/core/IoT Greengrassd start
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Deploy-gateway-avenger96.png)  
 
-2.	Go to SSK Cloud Connect  >> Group >> Gateway_Avenger96 >> Deployments, choose Deploy Option Provided
-
-
-
-
+3. After successful deployment of AWS IoT Greengrass, user will get an updated status of deployment process as shown below.  
  
+    **Note:** You may need to refresh your page to see the changes.
+
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20IoT%20Greengrass-Deployment_status.png" width="624">  
+
+    Setup completed on SSK Cloud Connect for AWS Traffic Light Demo  
+
+### Run AWS Traffic Light Demo  
+
+This demo shows how a AWS IoT Greengrass enabled device can interact with an IoT Connected device and shadows in an AWS IoT Greengrass group **[Gateway_Avenger96]**. A IoT Greengrass shadow is a JSON document that is used to store current or desired state information for devices.   
+
+In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_Switch]** can modify the state of another AWS IoT Greengrass connected device **[GG_TrafficLight]** and how these states can be synced to the **AWS Cloud**:  
+
+<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20Traffic%20Light%20Demo-BD.png"></p>  
+
+* Run the Demo script on the Avenger96 Board,  
+
+    <pre>
+    <b>root@stm32mp1-av96:~#</b> cd SSK_AWS_Demo
+    <b>root@stm32mp1-av96:~#</b> ./Gateway_Demo_avg.sh Demo.config</pre>    
+
+    **Note:**   When prompted for (y/n), type “y”  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Demo%20script.png)  
 
 
+### Demo Result  
 
+**SSK Cloud Connect >> Demo >> STM32MP1-SSK**
+* On SSK Cloud Connect dashboard, Traffic Light indication changed from Green to Yellow to Red according to Traffic switch condition.  
+* On the right Side, shadow of the traffic light signal displayed the same color as indicated on Amazon cloud. Avenger96 board sends the traffic signals to cloud securely using hardware security chip - OPTIGA™ TPM 2.0.  
+* Device Details – Avenger96 board sends the current firmware version, IoT Greengrass version, EUI64 ID to AWS cloud and displays the same on the Dashboard.  
+* Background Logs – Displays the secure boot, UBoot, Kernel and OPTIGA™ TPM 2.0 messages on dashboard and continuously scrolled.   
 
- 
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32MP1-SSK_result.png)  
 
+* On Avenger96 board, User can see the Traffic light indication logs, as shown below:  
 
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Indications-Avenger96.png)  
 
+* If a user wants to reset the Setup   
+    Please follow **SSK Cloud Connect** >> **Demo** >> **STM32MP1-SSK** >> **Press “Reset” button**  
+
+* Kill the demo process (or by pressing “CRTL + C”) and reboot the Avenger96 board, using below command.  
+
+    <code><b>root@stm32mp1-av96:~#</b> reboot -f</code>  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32MP1-SSK_reset.png)  
