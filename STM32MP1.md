@@ -9,5 +9,5 @@ STM32MP1 microprocessor includes dual Arm® Cortex® A7 and Cortex® M4 cores an
 
 
 ## Next Steps  
-Find the running **Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0** demo information in [Quick start]() 
+Find the running **Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0** demo information in [Quick start](STM32MP1_Quick-Start) 
  
