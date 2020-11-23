@@ -43,7 +43,7 @@ The mezzanine will be mounted on top of the Avenger96 board as shown below. When
 <b>Figure: Hardware Setup</b>
 </p>  
 
-## Software setup – Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0
+## Software Setup
 
 ### AWS Account creation and Arrow Cloud Connect tool configuration      
 The items mentioned below are specific to enabling AWS Cloud Services with the Security Starter Kit and only need to be completed once. The output from these configuration steps can be reused to connect other Security Starter Kits to AWS Cloud Services. **These steps must be completed prior to running the included demo.**
