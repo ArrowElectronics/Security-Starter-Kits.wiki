@@ -72,11 +72,11 @@ Connect the Mini USB (Power Cable) cable from the Giant Gecko 11 Starter Kit to 
 3. Launch Putty application, select the connection type: **Serial**, set the COM Port: **COM13** (or PC assigned COM port) and Speed: **115200** as shown below and click on “**Open**” button.  
   <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-Putty%20application.png)  
 
-### Power ON the STM32WB55 Board  
+### Power ON the GG11-LTE-M-SSK Board  
   
 Assuming that the Hardware is setup correctly and the SIM card is inserted in the slot, Power ON the board. The serial console will start showing logs as seen below.  
 
-![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-SBOOT%20logs.png)  
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/GG11-LTE_logs.png)  
 
 **Important:**  Please make note of the UID highlighted in red above. This will be required when configuring the Security Starter Kit Cloud Connect Tool outlined in section [AWS Account creation and Arrow Cloud Connect tool configuration](#AWS-Account-creation-and-Arrow-Cloud-Connect-tool-configuration).   
 
@@ -88,11 +88,11 @@ The included Hologram SIM card must be activated before it can be used with the 
 
 2. Once the account has been activated, navigate to <https://dashboard.hologram.io/activate> and follow the instructions to complete the activation of your SIM card.  
 
-    ![]()  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Hologram-activate%20SIM.png)  
 
 3. After activation, the SIM card shows in list as shown below.  
 
-    ![]()  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Hologram-%20SIM%20card%20in%20list.png)  
 
 [**Note:** The activation process will ask you to configure the SIM's APN to "hologram" with username and password empty. This will be done automatically through the demo on the EFM32GG11 STK.]  
 
@@ -126,27 +126,31 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
     * Press and hold the BTN0 button, while pressing the Reset on the SLSTK3701A board, then release.  
     * After “Resetting” the SLSTK3701A kit. It will ask to enter endpoint URL on Serial console screen as below.  
 
-        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Enter-Endpoint-URL_Serial%20console.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/GG11-LTE-Enter-Endpoint-URL_Serial%20console.png)  
 
         Paste the Endpoint URL here and press the “Enter” key on keyboard.  
 
-    * Display the device certificate stored in OPTIGA™ Trust M, copy from serial console. 
+    * Display the device certificate stored in OPTIGA™ Trust M, copy from serial console.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/GG11-LTE-display-device-certificate.png)  
+
 
 2. **GG11-LTE-M-SSK Quick Demo Setup**
 
     * Go to SSK Cloud Connect.  
     * Open the GG11-LTE-M-SSK  demo page. Go to SSK Cloud Connect >> Demo>> GG11-LTE-M-SSK.  
 
-        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-STM32WB55.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-GG11-LTE.png)  
 
     * Click on “Setup” button.  
     * Enter UID Number and paste collected device certificate then click on “setup” button.  
 
-        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-STM32WB55-SSK.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-GG11-LTE-M-SSK.png)  
 
         Successfully completed setup and it shows the message as below.  
 
-        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-STM32WB55-success.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-GG11-LTE-M-SSK-success.png)  
+
 
 ### SSK GG11-LTE-M-SSK- MQTT Demo  
 
@@ -155,11 +159,11 @@ This Demo shows how AWS FreeRTOS based LTE-M device can securely communicate wit
 * On SSK Cloud Connect, one can check the demo by configuring as shown below
     **SSK Cloud Connect >> Demo >> GG11-LTE-M-SSK**.    
     
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Check-STM32WB55-SSK-demo.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Check-GG11-LTEM-SSK-demo.png)  
 
     * **MQTT Message will display on the screen i.e. LTE-M MQTT Message Count 2**  
 
-        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-MQTT-message.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/GG11-LTE-MQTT-message.png)  
 
     * On SSK Cloud Connect dashboard, MQTT Messages are received to AWS Cloud securely using hardware security chip - OPTIGA™ Trust M.  
     * Background Logs – Displays the Secure bootloader, Xbee3 Info and OPTIGA™ Trust M message on dashboard as a continuous scroller.   
@@ -168,7 +172,7 @@ This Demo shows how AWS FreeRTOS based LTE-M device can securely communicate wit
     * Please follow **SSK Cloud Connect** >> **Demo** >> **GG11-LTE-M-SSK** >> **Press “Reset” button**   
     * **Reboot the GG11-LTE-M board by pressing the “Reset” Button**.  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32WB55-SSK_reset.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-GG11-LTE-M-SSK_reset.png)  
 
 
 ## Demo Inference  
