@@ -36,7 +36,7 @@
     * [Installation Steps](GG11_LTE_Quick-Start#Installation-Steps)  
        * [Hardware Setup](GG11_LTE_Quick-Start#Hardware-Setup)  
        * [Software Setup](GG11_LTE_Quick-Start#Software-Setup)  
-    * [Demo Setup](GG11_LTE_Quick-Start#Demo Setup)  
+    * [Demo Setup](GG11_LTE_Quick-Start#Demo-Setup)  
        * [AWS FreeRTOS MQTT Demo configuration](GG11_LTE_Quick-Start#AWS-FreeRTOS-MQTT-Demo-configuration)  
        * [SSK GG11-LTE-M-SSK- MQTT Demo](GG11_LTE_Quick-Start#SSK-GG11-LTE-M-SSK--MQTT Demo)
        * [Demo Inference](GG11_LTE_Quick-Start#Demo-Inference)    
