@@ -105,3 +105,84 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 2. Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.  
 <br>  The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool).  
 <br>  The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/gg11-lte-m-ssk/arrow-development-tools>  
+
+## DEMO SETUP  
+
+### AWS FreeRTOS MQTT Demo configuration  
+
+[**Note:** It is presumed that user has successfully created their own AWS account and completed the creation of an AWS EC2 instance for the Cloud Connect Tool, as outlined in Section [AWS Account creation and Arrow Cloud Connect tool configuration](#AWS-Account-creation-and-Arrow-Cloud-Connect-tool-configuration).  
+
+* Enter the URL that was created during the configuration of the AWS EC2 instance, which is outlined in the SSK Cloud Connect Installation & Setup Guide.  
+* Login to the SSK Cloud Connect tool with your AWS Active Credentials, which were created when configuring your AWS EC2 instance.  
+
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login-SSK%20Cloud.png)  
+
+1. **Configure Endpoint URL into device and Collect device certificate**  
+
+    * Copy Endpoint URL from SSK Cloud Connect >> settings  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Copy_Endpoint_URL.png)  
+
+    * Press and hold the BTN0 button, while pressing the Reset on the SLSTK3701A board, then release.  
+    * After “Resetting” the SLSTK3701A kit. It will ask to enter endpoint URL on Serial console screen as below.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Enter-Endpoint-URL_Serial%20console.png)  
+
+        Paste the Endpoint URL here and press the “Enter” key on keyboard.  
+
+    * Display the device certificate stored in OPTIGA™ Trust M, copy from serial console. 
+
+2. **GG11-LTE-M-SSK Quick Demo Setup**
+
+    * Go to SSK Cloud Connect.  
+    * Open the GG11-LTE-M-SSK  demo page. Go to SSK Cloud Connect >> Demo>> GG11-LTE-M-SSK.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-STM32WB55.png)  
+
+    * Click on “Setup” button.  
+    * Enter UID Number and paste collected device certificate then click on “setup” button.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-STM32WB55-SSK.png)  
+
+        Successfully completed setup and it shows the message as below.  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-STM32WB55-success.png)  
+
+### SSK GG11-LTE-M-SSK- MQTT Demo  
+
+This Demo shows how AWS FreeRTOS based LTE-M device can securely communicate with AWS Cloud.  
+
+* On SSK Cloud Connect, one can check the demo by configuring as shown below
+    **SSK Cloud Connect >> Demo >> GG11-LTE-M-SSK**.    
+    
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Check-STM32WB55-SSK-demo.png)  
+
+    * **MQTT Message will display on the screen i.e. LTE-M MQTT Message Count 2**  
+
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-MQTT-message.png)  
+
+    * On SSK Cloud Connect dashboard, MQTT Messages are received to AWS Cloud securely using hardware security chip - OPTIGA™ Trust M.  
+    * Background Logs – Displays the Secure bootloader, Xbee3 Info and OPTIGA™ Trust M message on dashboard as a continuous scroller.   
+
+* If a user wants to reset the Setup   
+    * Please follow **SSK Cloud Connect** >> **Demo** >> **GG11-LTE-M-SSK** >> **Press “Reset” button**   
+    * **Reboot the GG11-LTE-M board by pressing the “Reset” Button**.  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32WB55-SSK_reset.png)  
+
+
+## Demo Inference  
+
+The Security Stater kit with GG11-LTE-M-SSKand OPTIGA™ Trust M Demo covers the below listed functionalities:   
+1. **AWS Device Provisioning** – AWS Device Provisioning using OPTIGA™ Trust M chip Pre-Provision certificate to register/install device into the AWS cloud.  
+2. **AWS Authentication** - OPTIGA™ Trust M chip Pre-Provision certificate authenticated by AWS.  
+3. **Secure Communication** – Using OPTIGA™ Trust M securely communicated between AWS and GG11-LTE-M-SSKby storing the session credentials.  
+4. **AWS FreeRTOS** – Used the AWS FreeRTOS for the Application development, includes securely connecting your small, low-power devices to AWS cloud services like [AWS IoT Core](https://aws.amazon.com/iot-core/).  
+5. **Secure Boot** – Enabled secure bootloader features on GG11-LTE-M-SSK Board.  
+  
+
+**Note:** For more details about all above functionalities, please refer the following documents, located here; <https://www.arrow.com/en/products/gg11-lte-m-ssk/arrow-development-tools>  
+
+* Developer_Guide_GG11-LTE-M-SSK.docx    
+* Security Starter Kit Cloud Connect Installation & Setup Guide.docx  
+* Security Starter Kit Cloud Connect Users Guide.docx  
