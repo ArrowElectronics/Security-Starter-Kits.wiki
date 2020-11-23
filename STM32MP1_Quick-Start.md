@@ -324,3 +324,8 @@ Security Stater kit with STM32MP1 and OPTIGA™ TPM 2.0 Demo provides an example
 * Developer_Guide_STM32MP1_SSK.docx   
 * Security Starter Kit Cloud Connect Installation & Setup Guide.docx  
 * Security Starter Kit Cloud Connect Users Guide.docx  
+
+### [Return to Top](#Introduction)  
+
+### [Return to the Parent page](Gateways-or-Edge-Compute-Kits)  
+
