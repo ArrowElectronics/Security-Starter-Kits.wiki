@@ -230,17 +230,17 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
 
 3. Configure Endpoint URL into the device  
 
-    1. Copy Endpoint URL from SSK Cloud Connect >> settings  
+    * Copy Endpoint URL from SSK Cloud Connect >> settings  
 
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Copy_Endpoint_URL.png)  
 
-    Press the SW2 button and Reset the board (By Pressing “Reset” button as shown in figure "Hardware Setup"). It will ask to enter endpoint URL on Serial console screen as below.  
+    * Press the SW2 button and Reset the board (By Pressing “Reset” button as shown in figure "Hardware Setup"). It will ask to enter endpoint URL on Serial console screen as below.  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Enter-Endpoint-URL_Serial%20console.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Enter-Endpoint-URL_Serial%20console.png)  
 
-    Paste the Endpoint URL here and press the “Enter” key on keyboard. (Note: Default Echo is OFF, so cannot see your Endpoint URL value.)  
+    * Paste the Endpoint URL here and press the “Enter” key on keyboard. (Note: Default Echo is OFF, so cannot see your Endpoint URL value.)  
 
-    So, to verify that the correct endpoint URL was entered, on the serial console it will display the URL as shown above (with yellow marked).   
+    * So, to verify that the correct endpoint URL was entered, on the serial console it will display the URL as shown above (with yellow marked).   
 
 4. **Scan and Pairing the STM32WB55 with Mobile**.    
 
