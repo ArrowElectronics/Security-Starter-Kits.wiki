@@ -37,7 +37,7 @@ Arrow has worked closely with several technology suppliers to create a set of so
   
  
 ### Further Details
-See [product brief]() for a summary of product features and benefits.
+See [product brief](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/Security%20Starter%20Kit%20Platform_PB.pdf) for a summary of product features and benefits.
 
 ## Next Steps
 Find information about Security Starter Kit Platforms.  
