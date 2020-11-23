@@ -102,10 +102,10 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 ### File Sharing Setup between Host PC and AI_ML Board  
 1. **For Linux Host PC**  
-    1. File sharing between Linux Host PC and AI_ML board can be performed using Secure Shell Transfer Protocol i.e SCP shown in below example.  
+    1. File sharing between Linux Host PC and AI_ML board can be performed using Secure Shell Transfer Protocol i.e. SCP shown in below example.  
         <code><b>Linux_PC:~$</b> scp  root@<AI_ML_IPAddr>:</code>  
 
-    `**Doubt:** -- **Note:** The <Avg96_IPAddr> required in the command line, is as shown next to “inet addr” in the screen above. Please note Username (root) Password (root) and IP --`    
+    **Note:** The <AI_ML_IPAddr> required in the command line, is as shown next to “inet addr” in the screen above. Please note Username (root) Password (root) and IP      
 
 2. **For Windows Host PC**  
     1. File sharing between Windows Host PC and AI_ML board can be performed using **Winscp** tool.  
@@ -138,11 +138,11 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Generate_verification-script.png)  
 
-    4. Copy “/IoT Greengrass/certs/rootCA.pem” and “/greengrass/certs/verificationCert.crt” from AI_ML board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup on the AI_ML Board](#Wi-Fi-Setup-on-the-AI_ML Board)  
+    4. Copy “/greengrass/certs/rootCA.pem” and “/greengrass/certs/verificationCert.crt” from AI_ML board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup on the AI_ML Board](#Wi-Fi-Setup-on-the-AI_ML Board)  
 
         **Linux :**  
-        <code><b>root@stm32mp1-av96:~#</b> scp /IoT Greengrass/certs/rootCA.pem  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
-        <code><b>root@stm32mp1-av96:~#</b> scp /IoT Greengrass/certs/verificationCert.crt  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
+        <code><b>root@imx8qxpaiml:~#</b> scp /greengrass/certs/rootCA.pem  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
+        <code><b>root@imx8qxpaiml:~#</b> scp /greengrass/certs/verificationCert.crt  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
 
         **Windows:**   
         Use the “WINSCP” tool to copy the files from Avenger96 boards to Windows host PC.  
@@ -161,9 +161,9 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 3. Add OPTIGA™ TPM 2.0 Generated Device Certificate to Registered CA  
     1. Copy the content of Gateway device certificate using below command  
 
-        <code><b>root@stm32mp1-av96:~#</b> cat /IoT Greengrass/certs/aws_device_cert.pem</code>   
+        <code><b>root@imx8qxpaiml:~#</b> cat /greengrass/certs/aws_device_cert.pem</code>   
            &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>* "-----BEGIN CERTIFICATE-----\n"&bsol;</code>  
-           &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>* "...base64 data...\n"&#92;</code>  
+           &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>* "...base64 data...\n"&bsol;</code>  
            &emsp;   &emsp;&emsp;   &emsp;&emsp;  &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp;      <code>"-----END CERTIFICATE-----\n"</code>    
 
         And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”  
@@ -172,5 +172,154 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Device%20Certificate-registered-SSK%20cloud.png)  
 
-    > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to group  
+    > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to group.   
+
+## Demo Setup  
+### AWS Traffic Light Demo configuration and setup  
+
+1. Collect the Gateway MAC Address using below command on AI_ML Board using minicom console on Linux PC or putty in case of Windows Host.  
+
+    <code><b>root@imx8qxpaiml:~#</b> ifconfig wlan0 | grep -i HWaddr</code> 
+ 
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gateway%20MAC%20address-Minicom.png" width="624">  
+
+2. Open the IMX_8X-SSK demo page. Go to SSK Cloud Connect  >>  Demo >> IMX_8X-SSK  
+3. Press on “Setup” button.  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-STM32MP1.png)  
+
+4. Enter the MAC address and select Device Certificate (Saved certificate as defined in Section [CA Registration on SSK Cloud Connect](#CA-Registration-on-SSK-Cloud-Connect)).
+
+5. Press Click “Setup” button  
+
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-STM32MP1-SSK.png" width="624">     
+
+6. Please see the dialog window as shown below, and download the AIML-setup.zip file as shown below:  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Download-Avenger-setup-file.png)  
+
+    * **Unzip within Linux**  
+        <code><b>Linux_PC:~$</b> unzip AIML-setup.zip</code>  
+
+        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/unzip-avenger-setup-file-linux.png" width="624">  
+
+    * **Unzip within Windows**  
+        Use Winzip or another favorite tool  
+
+7. You will need to check the OPTIGA™ TPM 2.0 silicon soldered in your kit, using the command below. This information is required in the next step.  
+
+    <code><b>root@imx8qxpaiml:~#</b> p11tool --list-token-urls</code>  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Optiga-solder-check.png)  
+   
+    **Note:** 
+    Difference in the silicon part number prefix mentioned above;  
+    * SLB (Commercial Temp grade)  
+    * SLM (Industrial Temp grade)
+
+
+8. Edit the config.json file with the appropriate silicon that was provided in step #7. This file will be found in the directory you recently created when unzipping the AIML-setup.zip;   
+_/IoT Greengrass/config/config.json _ 
+
+    **Note:** The user can use the following methods to edit the file;    
+    1. From the Windows command prompt, type;  **notepad config.json** and make the change show below.  
+    2. The “vi” command is referenced and used below, but you can use any Editor to perform the same function.  
+ 
+    <pre><b>root@imx8qxpaiml:~#</b> vi /greengrass/config/config.json     
+    "principals" : {
+      "IoTCertificate" : {
+        "privateKeyPath" : "pkcs11:model=SLB9670;manufacturer=Infineon;token=greengrass;object=greenkey;type=private;pin-valu,
+        "certificatePath" : "file:///greengrass/certs/aws_device_cert.pem"
+      }
+    },</pre>
+
+
+9. Zip file contains the GG_Trafic_Light_AI and GG_Switch_AI certificates and key, user needs to copy all the files to AI_ML  board as mentioned below using commands or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](Wi-Fi-Setup-Avenger96-Board):
+
+    **Linux:**  
+    <pre>
+    <b>Linux_PC:~$</b> scp GG_TrafficLight_AI/* root@<AI_ML_IPAddr>:/home/root/SSK_AWS_Demo/  
+    <b>Linux_PC:~$</b> scp GG_Switch_AI/*   root@< AI_ML_IPAddr>:/home/root/SSK_AWS_Demo/  
+    <b>Linux_PC:~$</b> scp Demo.config   root@< AI_ML_IPAddr>:/home/root/SSK_AWS_Demo/  
+    <b>Linux_PC:~$</b> scp config.json   root@< AI_ML_IPAddr>:/greengrass/config/</pre>  
+
+    **Windows:**  
+    1. Use the “WINSCP” tool to copy ONLY the files contained in the directory (not the entire directory) from the GG_TrafficLight and GG_Switch directories on the Windows host PC to AI_ML Board directory here; SSK_AWS_Demo.  
+    2. Use the “WINSCP” tool to copy the files;   Demo.config and config.json to the SSE_AWS_Demo directory on the AI_ML board.  
+
+### Deploying Greengrass Group  
+
+1. Run the Greengrass demo on AI_ML board using below command, before deployment process  
+
+    <code><b>root@imx8qxpaiml:~#</b>./greengrass/ggc/core/greengrassd start</code>  
+
+2. Go to SSK Cloud Connect  >> Group >> Gateway_Aiml >> Deployments ,choose Deploy Option Provided  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Deploy-gateway-avenger96.png)  
+
+3. After successful deployment of AWS `IoT` Greengrass, user will get an updated status of deployment process as shown below.  
+ 
+    `Doubt -`**Note:** You may need to refresh your page to see the changes.
+
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20IoT%20Greengrass-Deployment_status.png" width="624">  
+
+    Setup completed on SSK Cloud Connect for AWS Traffic Light Demo  
+
+### Run AWS Traffic Light Demo  
+
+This demo shows how a AWS IoT Greengrass enabled device can interact with AWS IoT device shadows in an AWS IoT Greengrass group **[Gateway_Aiml]**. A Greengrass shadow is a JSON document that is used to store current or desired state information for devices.   
+
+In this demo, one can observe how one AWS IoT Greengrass device **[GG_Switch_AI]** can modify the state of another AWS IoT Greengrass device **[GG_TrafficLight_AI]** and how these states can be synced to the **AWS Cloud**:  
+
+<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20Traffic%20Light%20Demo-BD.png"></p>  
+
+* Run the Demo script on the AI_ML Board,  
+
+    <pre>
+    <b>root@imx8qxpaiml:~#</b>cd SSK_AWS_Demo
+    <b>root@imx8qxpaiml:~#</b>./Gateway_Demo_aiml.sh Demo.config </pre>    
+
+    **Note:**   When prompted for (y/n), type “y”  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Demo%20script.png)  
+
+
+### Demo Result  
+
+**SSK Cloud Connect >> Demo >> IMX_8X-SSK**
+* On SSK Cloud Connect dashboard, Traffic Light indication changed from Green to Yellow to Red according to Traffic switch condition.  
+* On the right Side, shadow of the traffic light signal displayed the same color as indicated on Amazon cloud. AI_ML board sends the traffic signals to the cloud securely, using the hardware security chip - OPTIGA™ TPM 2.0.  
+* Device Details – AI_ML board sends the current firmware version, Greengrass version, EUI64 ID to AWS cloud and displays the same on the Dashboard.  
+* Background Logs – Displays the secure boot, UBoot, Kernel and OPTIGA™ TPM 2.0 messages on dashboard and are continuously scrolled.   
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32MP1-SSK_result.png)  
+
+* On AI_ML  board, User can see the Traffic light indication logs, as shown below:  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Indications-Avenger96.png)  
+
+* If a user wants to reset the Setup   
+    Please follow **SSK Cloud Connect** >> **Demo** >> **IMX_8X-SSK** >> **Press “Reset” button**  
+
+* Kill the demo process (or by pressing “CRTL + C”) and reboot the Avenger96 board, using below command.  
+
+    <code><b>root@imx8qxpaiml:~#</b> reboot -f</code>  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32MP1-SSK_reset.png)  
+
+### Demo Inference  
+
+Security Stater kit with I.MX 8X and OPTIGA™ TPM 2.0 demo covers the below listed functionalities:   
+1. **AWS Provisioning** – Secure AWS Device Provisioning using OPTIGA™ TPM 2.0 chip to securely store the Gateway Device Certificate and Keys.  
+2. **AWS Authentication** – Secure OPTIGA™ TPM 2.0 chip stores the Gateway Device Certificate, which is authenticated with AWS Intermediate ROOTCA.  
+3. **Secure Communication** – Using OPTIGA™ TPM 2.0 to store the session credentials, secure communication between AWS and the AI_ML  board is achieved.  
+4. **AWS IoT Greengrass** – Enabled AWS Greengrass features on the AI_ML gateway for device Shadow Service.  
+5. **Secure Boot** – Enabled secure boot features on AI_ML Gateway Board.  
+6. **Measure boot** – Using OPTIGA™ TPM 2.0, Gateway is verifying the boot sequence.    
+
+**Note:** For more details about all above functionalities, please refer the following documents, located here; <https://www.arrow.com/en/products/imx-8x-ssk/arrow-development-tools>  
+
+* Developer_Guide_iMX8X_SSK.docx    
+* Security Starter Kit Cloud Connect Installation & Setup Guide.docx  
+* Security Starter Kit Cloud Connect Users Guide.docx  
 
