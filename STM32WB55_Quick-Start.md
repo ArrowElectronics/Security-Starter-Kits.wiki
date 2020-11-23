@@ -1,41 +1,34 @@
-# Quick Start of Security Starter Kit with i.MX 8X and OPTIGA™ TPM 2.0  
+# Quick Start of Security Starter Kit with STM32WB55 and OPTIGA™ Trust M  
 
 # Introduction  
 
-<img align="right" src="https://raw.githubusercontent.com/ArrowElectronics/Security-Starter-Kits/main/images/AI_ML_Frontview.png" width="350">  
+<img align="right" src="https://raw.githubusercontent.com/ArrowElectronics/Security-Starter-Kits/main/images/Part%20Number%20STM32WB55-SSK1.png" width="350">  
 
-This page will provide an example and showcase the functionality of AWS IoT Greengrass on the Arrow 96boards I.IMX8X_AI_ML Board using OPTIGA™ TPM 2.0 (Infineon SLB9670 or SLM9670). This demo also exhibits provisioning, authentication and secure communication features between the gateway/edge compute solution and the Cloud.  
+This page will showcase FreeRTOS and MQTT running on the STM32WB55 using the OPTIGA™ TrustM (shield2go) with secure communications to the cloud via a Mobile Application (SSK APP). This demo also covers the use of AWS Cognito for Mutual authentication & provisioning between AWS IoT Core and the STM32WB55.  
 
 ## Prerequisite  
 
-Below are the list of Hardware and software needed to enable the demonstration of the AWS IoT Greengrass and OPTIGA™ TPM 2.0 security, 
+Below are the list of Hardware and software needed to enable the demonstration of the FreeRTOS running on the STM32WB55 and OPTIGA™ Trust M secure element: 
 * Security Starter Kit Setup will require following  
-   * Arrow 96boards I.IMX8X_AI_ML  SBC  
-   * Arrow 96boards Tresor Mezzanine card (with the OPTIGA™ TPM 2.0 installed)  
-   * SDcard – 16GB  
-   * MicroUSB debug cable  
-   * Power Supply;  
-       * [MEANWELL GST60A12-P1J](https://www.arrow.com/en/products/gst60a12-p1j/mean-well-enterprises)  
-       * [5.5/2.1mm to 4.75/1.7mm cable DC plug converter](https://www.96boards.org/product/power/)    
-* Linux PC  with Minicom OR Windows PC with Putty and winscp  
-* Internet connectivity (Wi-Fi/Ethernet) of Board and Host PC should be on same Network.  
-
-
-## Scope of Detailed Design  
-
-Integration of AWS IoT Greengrass with OPTIGA™ TPM 2.0 to provide hardware-based endpoint device security. This integration ensures the use of private key to establish device identity, which is securely stored in tamper-proof hardware devices, which prevents the device from being compromised, impersonated and other malicious activities.  
+   * Infineon Shield2Go Cloud Security OPTIGA™ Trust M  
+   * ST Micro STM32WB55 evaluation kit (P-NUCLEO-WB55)  
+   * Custom cable connecting OPTIGA™ Trust M with STM32WB55 P-Nucleo kit  
+   * Micro USB cable (required for power and communication with the Host PC)  
+* HOST PC - Linux or Windows system  
+* Android or IOS mobile phone (with internet connectivity) – Not included    
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-setup%20schematic.png"  width="800">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55%20-%20Architecture.png"  width="800">
 <br>
-<b>Figure: Setup Schematic</b>
+<b>Figure: Architecture</b>
 </p>  
 
 # Installation Steps  
-## Hardware setup - Security Starter Kit with i.MX 8X and OPTIGA™ TPM 2.0  
+## Hardware setup  
 
-The i.MX 8X-SSK is shipped from the factory, pre-configured with the SD Card installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_IMX 8X SSK.docx]() Section 3.1 for the Hardware Setup details.   
-<https://www.arrow.com/en/products/imx-8x-ssk/arrow-development-tools>
+The Security Starter Kit with STM32WB55 and OPTIGA™ Trust M has been shipped pre-configured with the correct jumper settings. If this is not a new kit right out of the box, please refer to the [Developer_Guide_stm32wb55_SSK.docx[() 
+Section 2.1 for the proper jumper settings.   
+<https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>
 
 
 * Connect the power supply and MicroUSB cable to HOST PC as shown below:  
