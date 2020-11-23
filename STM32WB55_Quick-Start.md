@@ -26,7 +26,7 @@ Below are the list of Hardware and software needed to enable the demonstration o
 # Installation Steps  
 ## Hardware setup  
 
-The Security Starter Kit with STM32WB55 and OPTIGA™ Trust M has been shipped pre-configured with the correct jumper settings. If this is not a new kit right out of the box, please refer to the [Developer_Guide_stm32wb55_SSK.docx[() 
+The Security Starter Kit with STM32WB55 and OPTIGA™ Trust M has been shipped pre-configured with the correct jumper settings. If this is not a new kit right out of the box, please refer to the [Developer_Guide_stm32wb55_SSK.docx]() 
 Section 2.1 for the proper jumper settings.   
 <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>
 
