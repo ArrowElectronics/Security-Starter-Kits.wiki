@@ -165,23 +165,23 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
 5. Create New User in Cognito User pool.  
 
     This can be done either from the Android application (login screen) or from the AWS console. In case, if a confirmation is needed this can be done from the AWS Cognito console (in Users and groups).  
-        * Login AWS console - <https://aws.amazon.com/console/>  
-        * AWS Console >> Cognito Service >> Manage User pool >>   
-            1.	Select your newly created user pool from step #3  
-        * General Settings >> Users and groups >> **Create user**  
+    * Login AWS console - <https://aws.amazon.com/console/>    
+    * AWS Console >> Cognito Service >> Manage User pool >>   
+        1.	Select your newly created user pool from step #3  
+    * General Settings >> Users and groups >> **Create user**  
 
-            ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Create%20user-AWS%20console.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Create%20user-AWS%20console.png)    
 
-        * Make a note of Username and Password, which is used for login into the Mobile APP.   
+    * Make a note of Username and Password, which is used for login into the Mobile APP.   
 
 6. Create a new txt file with the following name AWS_Config.txt and enter the above noted parameters in the file i.e.  
-
-    **AWS_REGION**#<Enter-Region>   
-    **AWS_IOT_POLICY**#STM32WB55-policy  
-    **AWS_COGNITO_IDENTITY_POOLID**#<Enter-Identity-Pool-ID>  
-    **AWS_COGNITO_USER_POOLID**#<Enter-User-Pool-ID>  
-    **AWS_COGNITO_USER_APPCLIENTID**#<Enter-User-App-ID>  
-    **AWS_COGNITO_USER_APPCLIENTSECRET**#<Enter-User-App-SECRET>  
+    <pre>
+    <b>AWS_REGION</b>#&lt;Enter-Region&gt;     
+    <b>AWS_IOT_POLICY</b>#STM32WB55-policy  
+    <b>AWS_COGNITO_IDENTITY_POOLID</b>#&lt;Enter-Identity-Pool-ID&gt;  
+    <b>AWS_COGNITO_USER_POOLID</b>#&lt;Enter-User-Pool-ID&gt;  
+    <b>AWS_COGNITO_USER_APPCLIENTID</b>#&lt;Enter-User-App-ID&gt;  
+    <b>AWS_COGNITO_USER_APPCLIENTSECRET</b>#&lt;Enter-User-App-SECRET&gt;</pre>    
 
 7. Install Mobile APK and run. Can be found on the link listed below;   
     <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
