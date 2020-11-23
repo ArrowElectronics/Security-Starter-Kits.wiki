@@ -14,7 +14,7 @@ The Tresor Mezzanine Board adds advanced security features to the 96Boards SBCs.
 
 <br>  
 
-<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/GatewayEdge%20Compute%20Solutions.png"><br> <b>Figure: Gateways/Edge Compute Solutions</b></p>  
+<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/GatewayEdge%20Compute%20Solutions.png"><br> <b>Figure: Gateway/Edge Compute Solution Set-up</b></p>  
 
 <br>  
 
