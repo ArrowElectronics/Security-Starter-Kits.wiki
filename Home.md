@@ -25,7 +25,7 @@ Arrow has worked closely with several technology suppliers to create a set of so
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Part%20Number%20STM32WB55-SSK1.png" width="310"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Part%20Number%20GG11-LTE-M-SSK1.png" width="330">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Part%20Number%20GG11-LTE-M-SSK1.png" width="350">
 </p>  
 <p align="center"><b><a href="">STM32WB55-SSK</a>  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; <a href="">GG11-LTE-M-SSK</a></b> &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
 
