@@ -71,3 +71,37 @@ Connect the Mini USB (Power Cable) cable from the Giant Gecko 11 Starter Kit to 
 
 3. Launch Putty application, select the connection type: **Serial**, set the COM Port: **COM13** (or PC assigned COM port) and Speed: **115200** as shown below and click on “**Open**” button.  
   <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-Putty%20application.png)  
+
+### Power ON the STM32WB55 Board  
+  
+Assuming that the Hardware is setup correctly and the SIM card is inserted in the slot, Power ON the board. The serial console will start showing logs as seen below.  
+
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-SBOOT%20logs.png)  
+
+**Important:**  Please make note of the UID highlighted in red above. This will be required when configuring the Security Starter Kit Cloud Connect Tool outlined in section [AWS Account creation and Arrow Cloud Connect tool configuration](#AWS-Account-creation-and-Arrow-Cloud-Connect-tool-configuration).   
+
+### Activate the included SIM card  
+
+The included Hologram SIM card must be activated before it can be used with the DIGI® XBee3® LTE-M cellular module. This can be done by following these instructions:  
+
+1. In the browser, navigate to <https://hologram.io/> and create a new account.  
+
+2. Once the account has been activated, navigate to <https://dashboard.hologram.io/activate> and follow the instructions to complete the activation of your SIM card.  
+
+    ![]()  
+
+3. After activation, the SIM card shows in list as shown below.  
+
+    ![]()  
+
+[**Note:** The activation process will ask you to configure the SIM's APN to "hologram" with username and password empty. This will be done automatically through the demo on the EFM32GG11 STK.]  
+
+
+### AWS Account creation and Arrow Cloud Connect tool configuration      
+The items mentioned below are specific to enabling AWS Cloud Services with the Security Starter Kit and only need to be completed once. The output from these configuration steps can be reused to connect other Security Starter Kits to AWS Cloud Services. **These steps must be completed prior to running the included demo**.
+
+1. It is presumed that the user has an AWS Management Console account needed to complete the steps listed below. Otherwise, you will need to create an account; <https://aws.amazon.com/console/>
+
+2. Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.  
+<br>  The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool).  
+<br>  The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/gg11-lte-m-ssk/arrow-development-tools>  
