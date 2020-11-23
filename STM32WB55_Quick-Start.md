@@ -34,7 +34,7 @@ Section 2.1 for the proper jumper settings.
 * Connect the Micro USB cable to the PC & the STM32WB55 board USB connector (shown below) to supply power and serial console connectivity:  
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-%20Hw%20Setup.png">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55%20-Hw%20Setup.png">
 <br>
 <b>Figure: Hardware Setup</b>
 </p>   
@@ -75,15 +75,15 @@ Section 2.1 for the proper jumper settings.
 1. **Use Putty for the windows PC.**  
  
 2. Open Device Manager and check your COM Port as shown below.  
-<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/COM%20Port-USB%20Connection.png)    
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-COM%20Port.png)    
 
 3. Launch Putty application, select the connection type: **Serial**, set the COM Port: **COM13** (or PC assigned COM port) and Speed: **115200** as shown below and click on “**Open**” button.  
-  <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Putty%20application.png)  
+  <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-Putty%20application.png)  
 
 **Power ON the STM32WB55 Board**  
 Power ON the board. The serial console will start showing logs as seen below. Initial SBOOT logs indicate the Secure Bootloader and then the Application.  
 
-![]()  
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-SBOOT%20logs.png)  
 
 **NOTE:** If this is not a new kit right out of the box and the user does not see the SBOOT logs as shown above, please refer to [Developer_Guide_stm32wb55_SSK.docx]() section 2.2 Software Setup for further instructions.   
 
@@ -138,27 +138,27 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
     * Choose the **JSON** tab and paste the following:  
 
         <pre>
- "Version":"2012-10-17",
-   "Statement":[
-      {
-         "Effect":"Allow",
-         "Action":[
-            "iot:AttachPolicy",
-            "iot:AttachPrincipalPolicy",
-            "iot:Connect",
-            "iot:Publish",
-            "iot:Subscribe",
-            "iot:Receive",
-            "iot:GetThingShadow",
-            "iot:UpdateThingShadow",
-            "iot:DeleteThingShadow"
-         ], 
-         "Resource":[
-            "*"
-         ]
-     }
-   ]
-}</pre>  
+        "Version":"2012-10-17",
+        "Statement":[
+            {
+             "Effect":"Allow",
+             "Action":[
+                "iot:AttachPolicy",
+                "iot:AttachPrincipalPolicy",
+                "iot:Connect",
+                "iot:Publish",
+                "iot:Subscribe",
+                "iot:Receive",
+                "iot:GetThingShadow",
+                "iot:UpdateThingShadow",
+                "iot:DeleteThingShadow"
+             ], 
+             "Resource":[
+                "*"
+             ]
+           }
+        ]
+       }</pre>  
 
 * Choose Review policy, enter a name for the policy, and then choose Create policy.  
 
@@ -169,6 +169,30 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
         * AWS Console >> Cognito Service >> Manage User pool >>   
             1.	Select your newly created user pool from step #3  
         * General Settings >> Users and groups >> **Create user**  
+
+            ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Create%20user-AWS%20console.png)  
+
+        * Make a note of Username and Password, which is used for login into the Mobile APP.   
+
+6. Create a new txt file with the following name AWS_Config.txt and enter the above noted parameters in the file i.e.  
+
+    **AWS_REGION**#<Enter-Region>   
+    **AWS_IOT_POLICY**#STM32WB55-policy  
+    **AWS_COGNITO_IDENTITY_POOLID**#<Enter-Identity-Pool-ID>  
+    **AWS_COGNITO_USER_POOLID**#<Enter-User-Pool-ID>  
+    **AWS_COGNITO_USER_APPCLIENTID**#<Enter-User-App-ID>  
+    **AWS_COGNITO_USER_APPCLIENTSECRET**#<Enter-User-App-SECRET>  
+
+7. Install Mobile APK and run. Can be found on the link listed below;   
+    <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
+
+8. **Follow for FIRST TIME SETUP ONLY**,  (otherwise press “SKIP”)  
+    Click on “Browse for the Cognito details” and upload the **AWS_Config.txt** file created in step#6, verify the configurations, and then Press “**Save**” button on screen as shown - **First Time configuration screen**  
+
+    **Note:** If the Mobile App crashes after clicking “save”, please ensure the information in the AWS_Config.txt file was entered exactly as shown  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20App-Configuration.png)  
+
 
 
 
