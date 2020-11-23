@@ -160,7 +160,7 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
         ]
        }</pre>  
 
-* Choose Review policy, enter a name for the policy, and then choose Create policy.  
+    * Choose Review policy, enter a name for the policy, and then choose Create policy.  
 
 5. Create New User in Cognito User pool.  
 
