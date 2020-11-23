@@ -17,10 +17,10 @@ Shield2Go (S2GO Board) for OPTIGA™ Trust M offers a unique evaluation experien
 
 <br>  
 
-#### Security Starter Kit with ST Micro STM32WB55 and OPTIGA™ Trust M    
+#### [Security Starter Kit with ST Micro STM32WB55 and OPTIGA™ Trust M](STM32WB55_Quick-Start)    
 This combination includes a Trust M S2GO board and the ST Micro P-Nucleo-WB55 EVK. It supports BLE and Bluetooth® 5 connectivity. iOS and Android mobile apps are provided.  
 
-#### Security Starter Kit with Giant Gecko 11, XBee3 Module and OPTIGA™ Trust M 
+#### [Security Starter Kit with Giant Gecko 11, XBee3 Module and OPTIGA™ Trust M](GG11_LTE_Quick-Start) 
 This combination includes a Trust M S2GO board, Silicon Labs Giant Gecko 11 board, and XBee3 module for LTE-M connectivity.  
 
 <p align="center">
