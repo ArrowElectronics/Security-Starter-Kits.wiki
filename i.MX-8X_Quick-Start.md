@@ -91,7 +91,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
     **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.  
 
-    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Wi-Fi%20SSID-Minicom%20console.png" width="600">  
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Wi-Fi%20SSID-Minicom%20console.png">  
 
 
 2. Verify the IP address using below command to ensure that the Linux PC and AI_ML  board are in the same network. This is needed in next steps for copying the data.  
