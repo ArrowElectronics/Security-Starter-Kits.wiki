@@ -113,7 +113,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
     2. Double-click on Winscp icon to start the application.  
     3. Please enter board’s IP address (“inet addr” notated in yellow above), Username (root) and Password (root-optional) and press “Login” to connect with the AI_ML Board.  
 
-        ![]https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Login-Winscp.png)  
+        ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Login-Winscp.png)  
     4. Once user is connected to board, the files can be transferred using drag-and-drop feature from left to right pane. The left pane should point to the right location where the files are stored.  
 
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-File%20transfer%20panes-Winscp.png)  
