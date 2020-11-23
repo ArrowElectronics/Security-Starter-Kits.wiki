@@ -194,5 +194,93 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
     ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20App-Configuration.png)  
 
 
+## DEMO SETUP  
+
+### FreeRTOS MQTT Demo configuration  
+
+[**Note:** It is presumed that user has successfully created their own AWS account and completed the creation of an AWS EC2 instance for the Cloud Connect Tool, as outlined in Section [AWS Account creation and Arrow Cloud Connect tool configuration](#AWS-Account-creation-and-Arrow-Cloud-Connect-tool-configuration).  
+
+    1. Enter the URL that was provided during the configuration of the AWS EC2 instance and outlined in the Security Starter Kit Cloud Connect Installation Guide.  
+    2. Login to the SSK Cloud Connect tool with your AWS Active Credentials, which were created when configuring your AWS EC2 instance.  
+
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Login-SSK%20Cloud.png)  
+
+1. **STM32WB55 Quick Demo Setup**
+
+    1. Collect STM32WB55 **MAC Address** from serial console by pressing the reset button of the board.  
+
+        ![]()  
+
+    2. Open the STM32WB55 demo page. Go to SSK Cloud Connect >> Demo >> STM32WB55-SSK.  
+
+        ![]()  
+
+    3. Click on “Setup” button.  
+    4. Enter MAC address and click on “setup” button.  
+
+        **Note:** If “Setup Failed” error is seen, press Reset button and follow steps 3 & 4 again.  
+
+        ![]()  
+        ![]()  
+
+2. Sign into the App using the Cognito user credentials as mentioned above section [Setup for Mobile App](#Setup-for-Mobile-App) step #5.  
+
+    ![]()  
+
+3. Configure Endpoint URL into the device  
+
+    1. Copy Endpoint URL from SSK Cloud Connect >> settings  
+
+        ![]()  
+
+    Press the SW2 button and Reset the board (By Pressing “Reset” button as shown in figure "Hardwrae Setup"). It will ask to enter endpoint URL on Serial console screen as below.  
+
+    ![]()  
+
+    Paste the Endpoint URL here and press the “Enter” key on keyboard. (Note: Default Echo is OFF, so cannot see your Endpoint URL value.)  
+
+    So, to verify that the correct endpoint URL was entered, on the serial console it will display the URL as shown above (with yellow marked).   
+
+4. **Scan and Pairing the STM32WB55 with Mobile**.    
+
+    1. Click on the SCAN FOR BLE DEVICES button. Connect and Pair with STM32WB55 device. On the serial console to Press “Y” if passkey is match with mobile pair key.  
+
+        ![]()  
+
+This Demo shows how FreeRTOS based BLE device can securely communicate with AWS IoT Core Services via Mobile APP as a proxy. Only Authenticated devices can communicate with the Mobile app and the AWS cloud, which is achieved by implementing the **mutual authentication service** with help of OPTIGA™ Trust M Chip.
+
+* On SSK Cloud Connect, one can check the demo   
+    **SSK Cloud Connect >> Demo >> STM32WB55-SSK**  
+
+    ![]()  
+
+    * **MQTT Message will display on the screen i.e. BLE MQTT Message Count 2!**  
+
+        ![]()  
+
+    * On SSK Cloud Connect dashboard, MQTT Messages are received to AWS Cloud securely using hardware security chip - OPTIGA™ Trust M.  
+    * Background Logs – Displays the Secure bootloader, BLE Application and OPTIGA™ Trust M message on dashboard as continuous scroller.   
+
+* If a user wants to reset the Setup   
+    * Please follow **SSK Cloud Connect** >> **Demo** >> **STM32WB55-SSK** >> **Press “Reset” button**   
+    * **Reboot the STM32WB55 board by pressing the “Reset” Button**.  
+
+    ![]()  
+
+
+## Demo Inference  
+
+The Security Stater kit with STM32WB55 and OPTIGA™ Trust M Demo provides examples of the below listed functionalities:   
+1. **AWS Cognito** – It provides simple user identity and data synchronization service that helps securely manage and synchronize App data for your users across their mobile devices.  
+2. **Mutual Authentication** – the STM32WB55 device performs mutual authentication with the Mobile APP using OPTIGA™ Trust M before starting any communication. So only, an authenticated device can communicate with the AWS IoT Core Services via Mobile APP.  
+3. **Secure Communication** – secure communications between AWS IoT Core Services and the STM32WB55 are ensured by storing the session credentials in the OPTIGA™ Trust M.  
+4. **FreeRTOS** – Used open-sourced FreeRTOS for the driver and Application development, includes securely connecting your small, low-power devices to AWS cloud services like [AWS IoT Core](https://aws.amazon.com/iot-core/).   
+5. **Secure Boot** – Enabled secure bootloader features on STM32WB55 Board.  
+
+**Note:** For more details about all above functionalities, please refer the following documents, located here; <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
+
+* Developer_Guide_STM32WB55_SSK.docx   
+* Security Starter Kit Cloud Connect Installation & Setup Guide.docx  
+* Security Starter Kit Cloud Connect Users Guide.docx  
 
 
