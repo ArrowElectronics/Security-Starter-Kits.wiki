@@ -30,7 +30,7 @@ The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to pro
 </p>  
 
 # Installation Steps  
-## Hardware setup - Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0  
+## Hardware setup  
 
 The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings and SD Card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx]() Section for the Hardware Setup details.  <https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools>
 
