@@ -31,7 +31,7 @@ Section 2.1 for the proper jumper settings.
 <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>
 
 
-* Connect the Micro USB cable to the PC & the STM32WB55 board USB connector (shown below) to supply power and serial console connectivity:  
+Connect the Micro USB cable to the PC & the STM32WB55 board USB connector (shown below) to supply power and serial console connectivity:  
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55%20-Hw%20Setup.png">
