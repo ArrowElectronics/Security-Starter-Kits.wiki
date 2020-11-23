@@ -9,4 +9,4 @@ Please see [Arrow Security Starter Kits Resources](https://www.arrow.com/en/iot/
 | STM32WB55-SSK | ST Micro STM32WB55 and Infineon OPTIGA™ Trust M |
 | GG11-LTE-M-SSK | Silicon Labs Giant Gecko 11, XBee3 and Infineon OPTIGA™ Trust M |  
 
-![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Security%20Starter%20Kit_logos.png)
+![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Security%20Starter%20Kit_logos.jpg)
