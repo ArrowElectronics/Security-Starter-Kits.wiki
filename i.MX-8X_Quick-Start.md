@@ -181,12 +181,12 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
     <code><b>root@imx8qxpaiml:~#</b> ifconfig wlan0 | grep -i HWaddr</code> 
  
-    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gateway%20MAC%20address-Minicom.png" width="624">  
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Gateway%20MAC%20address-Minicom.png" width="624">  
 
 2. Open the IMX_8X-SSK demo page. Go to SSK Cloud Connect  >>  Demo >> IMX_8X-SSK  
 3. Press on “Setup” button.  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-STM32MP1.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/SSK%20Demo-iMX8X.png)  
 
 4. Enter the MAC address and select Device Certificate (Saved certificate as defined in Section [CA Registration on SSK Cloud Connect](#CA-Registration-on-SSK-Cloud-Connect)).
 
@@ -196,12 +196,12 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
 6. Please see the dialog window as shown below, and download the AIML-setup.zip file as shown below:  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Download-Avenger-setup-file.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Setup-iMX%208X-SSK.png)  
 
     * **Unzip within Linux**  
         <code><b>Linux_PC:~$</b> unzip AIML-setup.zip</code>  
 
-        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/unzip-avenger-setup-file-linux.png" width="624">  
+        <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/unzip-AIML-setup-file-linux.png" width="624">  
 
     * **Unzip within Windows**  
         Use Winzip or another favorite tool  
@@ -210,7 +210,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
     <code><b>root@imx8qxpaiml:~#</b> p11tool --list-token-urls</code>  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Optiga-solder-check.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Optiga-solder-check.png)  
    
     **Note:** 
     Difference in the silicon part number prefix mentioned above;  
@@ -234,7 +234,7 @@ _/IoT Greengrass/config/config.json _
     },</pre>
 
 
-9. Zip file contains the GG_Trafic_Light_AI and GG_Switch_AI certificates and key, user needs to copy all the files to AI_ML  board as mentioned below using commands or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](Wi-Fi-Setup-Avenger96-Board):
+9. Zip file contains the GG_Trafic_Light_AI and GG_Switch_AI certificates and key, user needs to copy all the files to AI_ML  board as mentioned below using commands or use winscp for Windows Host mentioned in section [Wi-Fi Setup on the AI_ML Board](Wi-Fi-Setup-on-the-AI_ML-Board):
 
     **Linux:**  
     <pre>
@@ -255,13 +255,13 @@ _/IoT Greengrass/config/config.json _
 
 2. Go to SSK Cloud Connect  >> Group >> Gateway_Aiml >> Deployments ,choose Deploy Option Provided  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Deploy-gateway-avenger96.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Deploy-gateway-AIML.png)  
 
 3. After successful deployment of AWS `IoT` Greengrass, user will get an updated status of deployment process as shown below.  
  
     `Doubt -`**Note:** You may need to refresh your page to see the changes.
 
-    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AWS%20IoT%20Greengrass-Deployment_status.png" width="624">  
+    <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-AWS%20IoT%20Greengrass-Deployment_status.png" width="624">  
 
     Setup completed on SSK Cloud Connect for AWS Traffic Light Demo  
 
@@ -281,7 +281,7 @@ In this demo, one can observe how one AWS IoT Greengrass device **[GG_Switch_AI]
 
     **Note:**   When prompted for (y/n), type “y”  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Demo%20script.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Traffic%20light%20Demo%20script.png)  
 
 
 ### Demo Result  
@@ -296,16 +296,16 @@ In this demo, one can observe how one AWS IoT Greengrass device **[GG_Switch_AI]
 
 * On AI_ML  board, User can see the Traffic light indication logs, as shown below:  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Indications-Avenger96.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Traffic%20light%20Indications-i.MX%208X.png)  
 
 * If a user wants to reset the Setup   
     Please follow **SSK Cloud Connect** >> **Demo** >> **IMX_8X-SSK** >> **Press “Reset” button**  
 
-* Kill the demo process (or by pressing “CRTL + C”) and reboot the Avenger96 board, using below command.  
+* Kill the demo process (or by pressing “CRTL + C”) and reboot the AI_ML board, using below command.  
 
     <code><b>root@imx8qxpaiml:~#</b> reboot -f</code>  
 
-    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-STM32MP1-SSK_reset.png)  
+    ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Demo-iMX%208X-SSK_reset.png)  
 
 ### Demo Inference  
 
