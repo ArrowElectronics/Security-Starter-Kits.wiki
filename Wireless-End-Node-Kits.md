@@ -1,5 +1,5 @@
 ## Wireless End Node Security Kits with OPTIGA™ Trust M  
-These boards support Bluetooth® LE and LTE-M connectivity. Trust M S2GO, which includes the OPTIGA™ Trust M, connects to the ST STM32WB55 EVK or the Silicon Labs Giant Gecko board. Arrow provides Android & iOS based mobile applications, which function as the BLE to WiFi conversion for AWS cloud services connectivity.  
+These boards support Bluetooth® LE and LTE-M connectivity. Trust M S2GO, which includes the OPTIGA™ Trust M, connects to the STM32WB55 EVK or the Silicon Labs Giant Gecko board. Arrow provides Android & iOS based mobile applications, which function as the BLE to WiFi conversion for AWS cloud services connectivity.  
 
 #### Trust M S2GO Board  
 <img align="right" src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Trust%20M%20S2GO%20board_transparent.png" width="100">  
