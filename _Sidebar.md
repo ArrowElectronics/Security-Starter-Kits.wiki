@@ -41,4 +41,4 @@
        * [SSK GG11-LTE-M-SSK- MQTT Demo](GG11_LTE_Quick-Start#SSK-GG11-LTE-M-SSK--MQTT-Demo)
        * [Demo Inference](GG11_LTE_Quick-Start#Demo-Inference)    
 ### [Ordering Information](Ordering-Information)
-### [Resources]()  
+### Resources  
