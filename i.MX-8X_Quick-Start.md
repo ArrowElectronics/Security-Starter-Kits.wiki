@@ -1,5 +1,7 @@
 # Quick Start of Security Starter Kit with i.MX 8X and OPTIGA™ TPM 2.0  
 
+# Introduction  
+
 This page will provide an example and showcase the functionality of AWS IoT Greengrass on the Arrow 96boards I.IMX8X_AI_ML Board using OPTIGA™ TPM 2.0 (Infineon SLB9670 or SLM9670). This demo also exhibits provisioning, authentication and secure communication features between the gateway/edge compute solution and the Cloud.  
 
 ## Prerequisite  
