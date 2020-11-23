@@ -80,7 +80,8 @@ Connect the Micro USB cable to the PC & the STM32WB55 board USB connector (shown
 3. Launch Putty application, select the connection type: **Serial**, set the COM Port: **COM13** (or PC assigned COM port) and Speed: **115200** as shown below and click on “**Open**” button.  
   <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-Putty%20application.png)  
 
-**Power ON the STM32WB55 Board**  
+### Power ON the STM32WB55 Board  
+  
 Power ON the board. The serial console will start showing logs as seen below. Initial SBOOT logs indicate the Secure Bootloader and then the Application.  
 
 ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55-SBOOT%20logs.png)  
