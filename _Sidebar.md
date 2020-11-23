@@ -10,7 +10,7 @@
        * [Hardware Setup](STM32MP1_Quick-Start#Hardware-Setup)  
        * [Software Setup](STM32MP1_Quick-Start#Software-Setup)  
        * [CA Registration on SSK Cloud Connect](STM32MP1_Quick-Start#CA-Registration-on-SSK-Cloud-Connect)  
-       * [Demo Setup](STM32MP1_Quick-Start#Demo Setup)  
+       * [Demo Setup](STM32MP1_Quick-Start#Demo-Setup)  
 * #### [i.MX 8X-Quick Start](i.MX-8X_Quick-Start) 
     * [Introduction](i.MX-8X_Quick-Start#introduction)  
        * [Prerequisite](i.MX-8X_Quick-Start#Prerequisite)  
