@@ -48,7 +48,9 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 | Isolation of credentials (keys) in a tamper-resistant element | Stored in OPTIGA™ TPM 2.0 |
 | Secure supply chain | Register RootCA in AWS and using RootCA creating the device certificate. Intermediate CA not used. Private key and device certificate are stored in the OPTIGA™ TPM 2.0 |  
 
+### [Return to the Parent page](https://github.com/ArrowElectronics/Security-Starter-Kits/wiki)  
+
 ## Next Steps
-* [Kit with STM32MP1]()  
-* [Kit with i.MX 8X]()  
+* [Kit with STM32MP1](STM32MP1_Quick-Start)  
+* [Kit with i.MX 8X](i.MX-8X_Quick-Start)  
 
