@@ -12,10 +12,10 @@ Arrow has worked closely with several technology suppliers to create a set of so
   * Arrow 96Boards SBC with the i.MX 8X application processor  
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1.png" width="260"> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32MP1.png" width="260"> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; 
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/AI_ML_Frontview.png" width="250">
 </p>  
-<p align="center"><b>STM32MP157-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; i.MX_8X-SSK</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;</p>  
+<p align="center"><b><a href="../STM32MP1">STM32MP157-SSK</a>  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; <a href="">i.MX_8X-SSK</a></b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;</p>  
 
 <br>  
 
@@ -24,10 +24,10 @@ Arrow has worked closely with several technology suppliers to create a set of so
   * Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution  
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/STM32WB55.png" width="300"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Gaint%20Gecko%2011-LTE%20Security%20starter%20kit.png" width="350">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Part%20Number%20STM32WB55-SSK1.png" width="300"> &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Part%20Number%20GG11-LTE-M-SSK1.png" width="350">
 </p>  
-<p align="center"><b>STM32WB55-SSK  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; GG11-LTE-M-SSK</b> &nbsp;&nbsp; </p>  
+<p align="center"><b><a href="">STM32WB55-SSK</a>  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;   &nbsp;&nbsp; <a href="">GG11-LTE-M-SSK</a></b> &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; </p>  
 
 <br>   
 
