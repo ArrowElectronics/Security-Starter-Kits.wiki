@@ -31,41 +31,144 @@ Section 2.1 for the proper jumper settings.
 <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>
 
 
-* Connect the power supply and MicroUSB cable to HOST PC as shown below:  
+* Connect the Micro USB cable to the PC & the STM32WB55 board USB connector (shown below) to supply power and serial console connectivity:  
 
 <p align="center">
 <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-%20Hw%20Setup.png">
 <br>
 <b>Figure: Hardware Setup</b>
-</p>  
+</p>   
 
-## Software setup – Security Starter Kit with i.MX 8X and OPTIGA™ TPM 2.0
+**Connection between OPTIGA™ Trust M with STM32WB55 board with the cable as per below table.**
+
+| Connections No | OPTIGA™ TrustM | STM32WB55 |
+| -------------- | -------------- | --------- |
+| 1(Red) | VCC | CN6.4 (+3v3) |
+| 2(Black) | GND | CN6.6 (GND) |
+| 3(Green) | RST | CN6.3 (NRST) |
+| 4(White) | SCL | CN5.10(D15) |
+| 5(Orange) | SDA | CN5.9(D14) |  
+
+
+## Software Setup  
+
+### Setup Serial console on your PC  
+
+**For Linux:**  
+
+1. Ensure minicom is installed in Linux PC.  
+2. Use Minicom for the Linux PC.    
+3. Open minicom serial setup window using below command.  
+    <code><b>einfochips@dell:~$</b> sudo  minicom -s</code>
+
+3. Set baud rate and other setting as per below.  
+  a. Baud rate = 115200  
+  b. Data = 8 bits  
+  c. Parity = none  
+  d. Stop = 1 bit  
+  e. Flow control = none  
+  f. Serial device **/dev/ttyACM0**  
+  g. **save the setup as dfl**  
+
+**For Windows:**
+
+1. **Use Putty for the windows PC.**  
+ 
+2. Open Device Manager and check your COM Port as shown below.  
+<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/COM%20Port-USB%20Connection.png)    
+
+3. Launch Putty application, select the connection type: **Serial**, set the COM Port: **COM13** (or PC assigned COM port) and Speed: **115200** as shown below and click on “**Open**” button.  
+  <br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/Putty%20application.png)  
+
+**Power ON the STM32WB55 Board**  
+Power ON the board. The serial console will start showing logs as seen below. Initial SBOOT logs indicate the Secure Bootloader and then the Application.  
+
+![]()  
+
+**NOTE:** If this is not a new kit right out of the box and the user does not see the SBOOT logs as shown above, please refer to [Developer_Guide_stm32wb55_SSK.docx]() section 2.2 Software Setup for further instructions.   
+
 
 ### AWS Account creation and Arrow Cloud Connect tool configuration      
-The items mentioned below are specific to enabling AWS Cloud Services with the Security Starter Kit and only need to be completed once. The output from these configuration steps can be reused to connect other Security Starter Kits to AWS Cloud Services. **These steps must be completed prior to running the included demo.**
+The items mentioned below are specific to enabling AWS Cloud Services with the Security Starter Kit and only need to be completed once. The output from these configuration steps can be reused to connect other Security Starter Kits to AWS Cloud Services. **These steps must be completed prior to running the included demo**.
 
 1. It is presumed that the user has an AWS Management Console account needed to complete the steps listed below. Otherwise, you will need to create an account; <https://aws.amazon.com/console/>
 
 2. Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.  
 <br>  The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool).  
-<br>  The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/imx-8x-ssk/arrow-development-tools>  
+<br>  The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx**;  <https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools>  
 
-### Software Setup on Linux Host PC (For Linux Users)
+### Setup for Mobile APP  
 
-1. Install console application **Minicom** on Linux PC 
-2. On Linux PC, open Minicom in the Linux PC. (For debugging purpose)  
-    <code><b>Linux_PC:~$</b> sudo  minicom -s</code>
+**Mobile App contains following feature:**  
 
-3. Set baud rate and other setting as per below  
-  a. Baud rate 115200  
-  b. Parity none  
-  c. Hardware flow control/software flow control none  
-  d. Serial device /dev/ttyUSB0  
-  e. **save the setup as dfl**  
+* Scan and connect to nearby BLE devices running FreeRTOS  
+* Act as a proxy to transmit MQTT messages between STM32WB55 and the AWS IoT cloud  
+* Mutual Authentication between STM32WB55 and Mobile App  
 
-4. After the AI_ML board boots up, it will display below login console on minicom terminal on Linux PC. 
-5. Username for board is “root” without any password (if asked for)  
-<br>  ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Login%20Console-Minicom-Linux.png)  
+**Prerequisite:**  
+
+* Amazon Cognito lets you add user sign-up, sign-in, and access control to your web and mobile apps quickly and easily. Amazon Cognito scales to millions of users and supports sign-in with social identity providers.  
+
+Please follow below steps to create AWS Cognito user. This is needed to login into the Mobile APP. 
+
+1. If you have created the Amazon Cognito user pool in AWS console then jump to step 5, otherwise continue to step 2.  
+2. To create an Amazon Cognito user pool in AWS Console.  
+    * In AWS console, Open the Amazon Cognito console (Service), and choose **Manage User Pools**.   
+    * Choose **Create a user pool**.  
+    * Give the user pool a name, and then choose **Review defaults**.  
+    * From the navigation pane, choose **App clients**, and then choose **Add an app client**.  
+    * Enter a name for the app client, and then choose **Create app client**.  
+    * From the navigation pane, choose **Review**, and then choose **Create pool**.   
+    * Make a note of the pool ID that appears on the **General Settings** page of your user pool.   
+    * From the navigation pane, choose **App clients**, and then choose **Show details**.   
+    * Make a note of the app client ID and app client secret.  
+
+3. To create an Amazon Cognito identity pool in AWS Console.  
+    * In AWS Console, Open the Amazon Cognito console (Service), and choose **Manage Identity Pools**.   
+    * Choose **Create new identity pool**.  
+    * Enter a name for your identity pool.  
+    * Expand **Authentication providers**, choose the **Cognito** tab, and then enter your user pool ID and app client ID.  
+    * Choose **Create Pool**.  
+    * Expand **View Details**, and make a note of the two IAM role names. Choose **Allow** to create the IAM roles for authenticated and unauthenticated identities to access Amazon Cognito.  
+    * Choose **Edit identity pool**. Make a note of the identity pool ID. It should be of the form; us-west-2:12345678-1234-1234-1234-123456789012.  
+  
+4. To create and attach an IAM policy to the authenticated identity.  
+    * In AWS console, Open the IAM console, and from the navigation pane, choose **Roles**.  
+    * Find and choose your authenticated identity's role, choose **Attach policies**, and then choose **Add inline policy**.  
+    * Choose the **JSON** tab and paste the following:  
+
+        <pre>
+ "Version":"2012-10-17",
+   "Statement":[
+      {
+         "Effect":"Allow",
+         "Action":[
+            "iot:AttachPolicy",
+            "iot:AttachPrincipalPolicy",
+            "iot:Connect",
+            "iot:Publish",
+            "iot:Subscribe",
+            "iot:Receive",
+            "iot:GetThingShadow",
+            "iot:UpdateThingShadow",
+            "iot:DeleteThingShadow"
+         ], 
+         "Resource":[
+            "*"
+         ]
+     }
+   ]
+}</pre>  
+
+* Choose Review policy, enter a name for the policy, and then choose Create policy.  
+
+5. Create New User in Cognito User pool.  
+
+    This can be done either from the Android application (login screen) or from the AWS console. In case, if a confirmation is needed this can be done from the AWS Cognito console (in Users and groups).  
+        * Login AWS console - <https://aws.amazon.com/console/>  
+        * AWS Console >> Cognito Service >> Manage User pool >>   
+            1.	Select your newly created user pool from step #3  
+        * General Settings >> Users and groups >> **Create user**  
 
 
-### Software Setup on Windows Host PC (For Windows Users)  
+
