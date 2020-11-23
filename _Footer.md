@@ -1,4 +1,4 @@
-Please see [Arrow Embedded Security Resources](https://www.arrow.com/en/iot/iot-security/overview) page.
+Please see [Arrow Security Starter Kits Resources](https://www.arrow.com/en/iot/iot-security/overview) page for further information.
 
 #### Ordering Information  
 
