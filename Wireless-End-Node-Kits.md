@@ -46,9 +46,11 @@ This combination includes a Trust M S2GO board, Silicon Labs Giant Gecko 11 boar
 | Isolation of credentials (keys) in a tamper-resistant element | Stored in OPTIGA™ Trust M |
 | Secure supply chain | Register RootCA in AWS and using RootCA creating the device certificate. Intermediate CA not used. Private key and device certificate are stored in the OPTIGA™ Trust M |  
 
+### [Return to the Parent page](https://github.com/ArrowElectronics/Security-Starter-Kits/wiki)  
+
 ## Next Steps
-* [Kit with STM32WB55]()  
-* [Kit with Mighty Gecko]() 
+* [Kit with STM32WB55](STM32WB55_Quick-Start)  
+* [Kit with Mighty Gecko](GG11_LTE_Quick-Start) 
 
 
 
