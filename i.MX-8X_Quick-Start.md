@@ -140,14 +140,14 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
         ![](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/images/i.MX%208X-Generate_verification-script.png)  
 
-    4. Copy “/greengrass/certs/rootCA.pem” and “/greengrass/certs/verificationCert.crt” from AI_ML board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup on the AI_ML Board](#Wi-Fi-Setup-on-the-AI_ML Board)  
+    4. Copy “/greengrass/certs/rootCA.pem” and “/greengrass/certs/verificationCert.crt” from AI_ML board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup on the AI_ML Board](#Wi-Fi-Setup-on-the-AI_ML-Board)  
 
         **Linux :**  
         <code><b>root@imx8qxpaiml:~#</b> scp /greengrass/certs/rootCA.pem  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
         <code><b>root@imx8qxpaiml:~#</b> scp /greengrass/certs/verificationCert.crt  <Linux_PC_usename>@<Linux_PC_IP_Addr>:/PATH</code>  
 
         **Windows:**   
-        Use the “WINSCP” tool to copy the files from Avenger96 boards to Windows host PC.  
+        Use the “WINSCP” tool to copy the files from AIML boards to Windows host PC.  
 
     5. Upload the CA certificate (rootCA.pem) and verification certificate (verificationCert.crt), SSK  cloud connect >> Certificate >> Register CA on SSK Cloud Connect. This will get the notification “CA Certificate registered successfully”.  
 
