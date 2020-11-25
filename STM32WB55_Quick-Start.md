@@ -139,7 +139,7 @@ Please follow below steps to create AWS Cognito user. This is needed to login in
     * Choose the **JSON** tab and paste the following:  
 
         <pre>
-        "Version":"2012-10-17",
+        {"Version":"2012-10-17",
         "Statement":[
             {
              "Effect":"Allow",
