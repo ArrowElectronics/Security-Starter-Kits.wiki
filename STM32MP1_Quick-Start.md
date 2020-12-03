@@ -15,7 +15,7 @@ Below are the list of Hardware and software needed to enable demonstration of th
   * Arrow 96boards Tresor Mezzanine card (with the OPTIGA™ TPM 2.0 installed)
   * SD card – 16GB
   * MicroUSB debug cable
-  * [MEAN WELL GST60A12-P1J](https://www.arrow.com/en/products/gst60a12-p1j/mean-well-enterprises) Power Supply
+  * Autec [WM24P6-12-A-QL](https://www.arrow.com/en/products/wm24p6-12-a-ql/autec-power-systems?q=WM24P6-12-A-QL) Power Supply
 * Linux PC with Minicom OR Windows PC with Putty 
 * Internet connectivity (Wi-Fi/Ethernet) of Board and Host PC should be on same Network.  
 
