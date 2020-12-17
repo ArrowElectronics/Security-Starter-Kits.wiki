@@ -10,5 +10,7 @@
 * [GG11-LTE-M-SSK Developers Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/GG11-LTE-M-SSK/GG11-LTE-M-SSK%20Developers%20Guide%20v10%20FINAL.pdf) 
 * [i.MX_8X-SSK Developers Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/i.MX_8X-SSK/i.MX_8X-SSK%20Developers%20Guide%20v1.4%20FINAL.pdf) 
 
-
+### SSK Cloud guide
+* [SSK Cloud Connect Installation & Setup Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/Cloud-Connect-Tool/SSK%20Cloud%20Connect%20Installation%20%26%20Setup%20Guide%20v1.0%20FINAL.pdf)  
+* [SSK Cloud Connect Users Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/Cloud-Connect-Tool/SSK%20Cloud%20Connect%20Users%20Guide%20v1.0%20FINAL.pdf) 
 
