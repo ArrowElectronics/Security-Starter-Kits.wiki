@@ -14,5 +14,5 @@
 * [SSK Cloud Connect Installation & Setup Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/Cloud-Connect-Tool/SSK%20Cloud%20Connect%20Installation%20%26%20Setup%20Guide%20v1.0%20FINAL.pdf)  
 * [SSK Cloud Connect Users Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/Cloud-Connect-Tool/SSK%20Cloud%20Connect%20Users%20Guide%20v1.0%20FINAL.pdf) 
 
-### SSK Platform_Product Brief
+### SSK Portfolio Product Brief
 [Security Starter Kit Platform Product Brief](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/main/Security%20Starter%20Kit%20Platform_PB.pdf) 
