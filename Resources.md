@@ -1,4 +1,4 @@
-Download SSK Andriod APP [here](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/STM32WB55-SSK/Andriod-APP.zip)
+Download SSK Android APP [here](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/STM32WB55-SSK/Andriod-APP.zip)
 
 ### Quick Start Guide
 * [STM32MP157-SSK Quick Start Guide](https://github.com/ArrowElectronics/Security-Starter-Kits/blob/STM32MP157-SSK/STM32MP157-SSK%20Quick%20Start%20Guide%20v1.1%20FINAL.pdf)  
